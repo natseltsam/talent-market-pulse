@@ -651,3 +651,62 @@ snapshot_date,company,source,function,open_jobs,open_postings
 2026-12-02,openai,ashby,Research & ML,77,77
 2026-12-02,openai,ashby,Sales & GTM,241,241
 2026-12-02,openai,ashby,Security & Trust,35,35
+2026-12-03,anthropic,greenhouse,Data & Analytics,3,3
+2026-12-03,anthropic,greenhouse,Engineering,123,140
+2026-12-03,anthropic,greenhouse,Finance,41,42
+2026-12-03,anthropic,greenhouse,"Legal, Policy & Compliance",37,37
+2026-12-03,anthropic,greenhouse,Marketing & Comms,32,32
+2026-12-03,anthropic,greenhouse,People,18,19
+2026-12-03,anthropic,greenhouse,"Product, Design & Programs",81,94
+2026-12-03,anthropic,greenhouse,Research & ML,65,71
+2026-12-03,anthropic,greenhouse,Sales & GTM,120,132
+2026-12-03,anthropic,greenhouse,Security & Trust,73,79
+2026-12-03,binance,greenhouse,Data & Analytics,14,17
+2026-12-03,binance,greenhouse,Engineering,17,17
+2026-12-03,binance,greenhouse,Finance,4,4
+2026-12-03,binance,greenhouse,IT & Business Systems,8,8
+2026-12-03,binance,greenhouse,"Legal, Policy & Compliance",50,50
+2026-12-03,binance,greenhouse,Marketing & Comms,12,12
+2026-12-03,binance,greenhouse,Operations & Support,20,21
+2026-12-03,binance,greenhouse,Other,5,5
+2026-12-03,binance,greenhouse,People,6,6
+2026-12-03,binance,greenhouse,"Product, Design & Programs",18,18
+2026-12-03,binance,greenhouse,Research & ML,6,6
+2026-12-03,binance,greenhouse,Sales & GTM,59,61
+2026-12-03,binance,greenhouse,Security & Trust,6,6
+2026-12-03,deliveroo,greenhouse,Data & Analytics,5,6
+2026-12-03,deliveroo,greenhouse,Engineering,29,46
+2026-12-03,deliveroo,greenhouse,Finance,6,6
+2026-12-03,deliveroo,greenhouse,IT & Business Systems,1,1
+2026-12-03,deliveroo,greenhouse,"Legal, Policy & Compliance",3,3
+2026-12-03,deliveroo,greenhouse,Marketing & Comms,15,20
+2026-12-03,deliveroo,greenhouse,Operations & Support,13,14
+2026-12-03,deliveroo,greenhouse,Other,2,2
+2026-12-03,deliveroo,greenhouse,People,7,7
+2026-12-03,deliveroo,greenhouse,"Product, Design & Programs",7,12
+2026-12-03,deliveroo,greenhouse,Research & ML,4,4
+2026-12-03,deliveroo,greenhouse,Sales & GTM,66,72
+2026-12-03,deliveroo,greenhouse,Security & Trust,4,4
+2026-12-03,okta,greenhouse,Engineering,132,135
+2026-12-03,okta,greenhouse,Finance,11,13
+2026-12-03,okta,greenhouse,IT & Business Systems,44,44
+2026-12-03,okta,greenhouse,"Legal, Policy & Compliance",2,2
+2026-12-03,okta,greenhouse,Marketing & Comms,20,20
+2026-12-03,okta,greenhouse,Operations & Support,14,14
+2026-12-03,okta,greenhouse,Other,1,1
+2026-12-03,okta,greenhouse,People,9,10
+2026-12-03,okta,greenhouse,"Product, Design & Programs",23,23
+2026-12-03,okta,greenhouse,Sales & GTM,85,87
+2026-12-03,okta,greenhouse,Security & Trust,16,16
+2026-12-03,openai,ashby,Data & Analytics,12,12
+2026-12-03,openai,ashby,Engineering,275,275
+2026-12-03,openai,ashby,Finance,27,27
+2026-12-03,openai,ashby,IT & Business Systems,6,6
+2026-12-03,openai,ashby,"Legal, Policy & Compliance",19,19
+2026-12-03,openai,ashby,Marketing & Comms,41,41
+2026-12-03,openai,ashby,Operations & Support,62,62
+2026-12-03,openai,ashby,People,36,36
+2026-12-03,openai,ashby,"Product, Design & Programs",37,37
+2026-12-03,openai,ashby,Research & ML,77,77
+2026-12-03,openai,ashby,Sales & GTM,249,249
+2026-12-03,openai,ashby,Security & Trust,35,35
