@@ -174,3 +174,8 @@ started_at,snapshot_date,company,http_status,records_count,error_message,status,
 2026-12-13T04:59:08+00:00,2026-12-13,binance,200,231,,success,greenhouse
 2026-12-13T04:59:08+00:00,2026-12-13,deliveroo,200,186,,success,greenhouse
 2026-12-13T04:59:08+00:00,2026-12-13,openai,200,904,,success,ashby
+2026-12-14T04:04:25+00:00,2026-12-14,anthropic,200,719,,success,greenhouse
+2026-12-14T04:04:25+00:00,2026-12-14,okta,200,340,,success,greenhouse
+2026-12-14T04:04:25+00:00,2026-12-14,binance,200,229,,success,greenhouse
+2026-12-14T04:04:25+00:00,2026-12-14,deliveroo,200,186,,success,greenhouse
+2026-12-14T04:04:25+00:00,2026-12-14,openai,200,904,,success,ashby
