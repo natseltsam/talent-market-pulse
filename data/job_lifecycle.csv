@@ -239,7 +239,7 @@ anthropic,greenhouse,4532897008,"Manager, Technical Deployment (Financial Servic
 anthropic,greenhouse,4532903008,Forward Deployed Engineer,Engineering,2026-08-17T08:05:11-04:00,2026-08-17T08:05:11-04:00,0,2026-11-20,2026-12-16,,0
 anthropic,greenhouse,4532906008,Forward Deployed Engineer,Engineering,2026-08-17T07:59:59-04:00,2026-08-17T07:59:59-04:00,0,2026-11-20,2026-12-16,,0
 anthropic,greenhouse,4532928008,"AI Outcomes Manager, Financial Services",Sales & GTM,2026-08-17T10:04:09-04:00,2026-08-17T10:04:09-04:00,0,2026-11-20,2026-12-16,,0
-anthropic,greenhouse,4532948008,Customer Success Manager,Sales & GTM,2026-08-19T06:29:09-04:00,2026-08-19T06:29:09-04:00,0,2026-11-20,2026-12-16,,0
+anthropic,greenhouse,4532948008,Customer Success Manager,Sales & GTM,2026-08-19T06:29:09-04:00,2026-08-19T06:29:09-04:00,0,2026-11-20,2026-12-16,2026-12-16,0
 anthropic,greenhouse,4532951008,Technical Deployment Lead,Engineering,2026-08-19T08:26:57-04:00,2026-08-19T08:26:57-04:00,0,2026-11-20,2026-11-29,2026-12-01,0
 anthropic,greenhouse,4532953008,Customer Success Manager,Sales & GTM,2026-08-18T00:32:10-04:00,2026-08-18T00:32:10-04:00,0,2026-11-20,2026-12-16,,0
 anthropic,greenhouse,4532975008,Head of Technology Partnerships,Sales & GTM,2026-08-14T18:06:50-04:00,2026-08-14T18:06:50-04:00,0,2026-11-20,2026-12-16,,0
@@ -322,7 +322,7 @@ anthropic,greenhouse,4545691008,Staff / Senior Data Center Security Engineer,Sec
 anthropic,greenhouse,4545719008,Head of Strategic Startups,Sales & GTM,2026-09-11T13:31:44-04:00,2026-09-11T13:31:44-04:00,0,2026-11-20,2026-12-03,2026-12-04,0
 anthropic,greenhouse,4546735008,"Software Engineer, Tokens and Prompt Structures",Research & ML,2026-09-16T10:12:43-04:00,2026-09-16T10:12:43-04:00,0,2026-11-20,2026-12-16,,0
 anthropic,greenhouse,4546867008,"Manager, Customer Success – Cyber",Sales & GTM,2026-09-16T12:07:17-04:00,2026-09-16T12:07:17-04:00,0,2026-11-20,2026-12-16,,0
-anthropic,greenhouse,4546879008,Technical Architect ,Sales & GTM,2026-09-11T19:40:53-04:00,2026-09-11T19:40:53-04:00,0,2026-11-20,2026-12-08,2026-12-08,0
+anthropic,greenhouse,4546879008,Technical Architect ,Sales & GTM,2026-09-11T19:40:53-04:00,2026-09-11T19:40:53-04:00,0,2026-11-20,2026-12-16,,1
 anthropic,greenhouse,4547403008,"Senior + Software Engineer, Search",Research & ML,2026-09-11T19:13:18-04:00,2026-09-11T19:13:18-04:00,0,2026-11-20,2026-12-16,,0
 anthropic,greenhouse,4547554008,Security Technology Deployment Specialist,Security & Trust,2026-09-19T19:21:00-04:00,2026-09-19T19:21:00-04:00,0,2026-11-20,2026-12-16,,0
 anthropic,greenhouse,4547555008,Protective Intelligence Analyst ,Security & Trust,2026-09-15T21:31:25-04:00,2026-09-15T21:31:25-04:00,0,2026-11-20,2026-12-14,2026-12-15,0
@@ -359,11 +359,11 @@ anthropic,greenhouse,4552057008,Capacity Deployment Lead - Data Center Operation
 anthropic,greenhouse,4552150008,Risk & Insurance Specialist,Finance,2026-10-15T17:32:39-04:00,2026-10-15T17:32:39-04:00,0,2026-11-20,2026-12-16,,0
 anthropic,greenhouse,4552198008,"Applied AI Architects, Partner",Engineering,2026-09-29T04:24:59-04:00,2026-09-29T04:24:59-04:00,0,2026-11-20,2026-12-16,,0
 anthropic,greenhouse,4552211008,"Applied AI Architect, Startups",Engineering,2026-09-23T04:57:05-04:00,2026-09-23T04:57:05-04:00,0,2026-11-20,2026-12-16,,0
-anthropic,greenhouse,4552212008,"Applied AI Engineer, Startups",Engineering,2026-09-23T05:01:26-04:00,2026-09-23T05:01:26-04:00,0,2026-11-20,2026-12-16,,0
+anthropic,greenhouse,4552212008,"Applied AI Engineer, Startups",Engineering,2026-09-23T05:01:26-04:00,2026-09-23T05:01:26-04:00,0,2026-11-20,2026-12-16,2026-12-16,0
 anthropic,greenhouse,4552216008,"Applied AI Architect, Partnerships",Engineering,2026-09-28T03:22:51-04:00,2026-09-28T03:22:51-04:00,0,2026-11-20,2026-12-16,,0
 anthropic,greenhouse,4552341008,"Digital Campaigns, Policy Advocacy","Legal, Policy & Compliance",2026-09-24T19:59:14-04:00,2026-09-24T19:59:14-04:00,0,2026-11-20,2026-11-24,2026-11-24,0
 anthropic,greenhouse,4552387008,"Strategy & Operations, Office of the CCO",Sales & GTM,2026-09-23T20:21:19-04:00,2026-09-23T20:21:19-04:00,0,2026-11-20,2026-12-16,,1
-anthropic,greenhouse,4552810008,"Finance & Strategy, Deal Strategy",Finance,2026-09-29T12:23:31-04:00,2026-09-25T09:01:07-04:00,1,2026-11-20,2026-12-16,,0
+anthropic,greenhouse,4552810008,"Finance & Strategy, Deal Strategy",Finance,2026-09-29T12:23:31-04:00,2026-09-25T09:01:07-04:00,1,2026-11-20,2026-12-16,2026-12-16,0
 anthropic,greenhouse,4552864008,"Recruiter, Go-To-Market (GTM) ",People,2026-09-28T06:24:30-04:00,2026-09-28T06:24:30-04:00,0,2026-11-20,2026-12-16,,0
 anthropic,greenhouse,4552966008,"Marketing Analytics Lead, Enterprise Marketing",Marketing & Comms,2026-09-25T16:08:42-04:00,2026-09-25T16:08:42-04:00,0,2026-11-20,2026-12-16,,0
 anthropic,greenhouse,4553068008,"Product Manager, Enterprise Privacy","Product, Design & Programs",2026-10-07T13:23:27-04:00,2026-10-07T13:23:27-04:00,0,2026-11-20,2026-12-04,2026-12-05,0
@@ -448,7 +448,7 @@ anthropic,greenhouse,4562820008,Data Center Energy Lead,Engineering,2026-11-03T1
 anthropic,greenhouse,4562851008,"Community Engagement Manager, Data Centers (Indiana & Kentucky)","Legal, Policy & Compliance",2026-10-18T18:33:46-04:00,2026-10-18T18:33:46-04:00,0,2026-11-20,2026-12-16,,0
 anthropic,greenhouse,4562903008,"Applied AI Engineer, Startups (Life Sciences)",Engineering,2026-10-15T18:47:12-04:00,2026-10-15T18:47:12-04:00,0,2026-11-20,2026-12-11,2026-12-12,0
 anthropic,greenhouse,4562913008,"Applied AI Engineer, Startups (Physical AI)",Engineering,2026-10-15T18:50:02-04:00,2026-10-15T18:50:02-04:00,0,2026-11-20,2026-12-16,,0
-anthropic,greenhouse,4562967008,"AI Outcomes Manager, Enterprise Tech",Sales & GTM,2026-10-16T21:12:59-04:00,2026-10-16T21:12:59-04:00,0,2026-11-20,2026-12-16,,0
+anthropic,greenhouse,4562967008,"AI Outcomes Manager, Enterprise Tech",Sales & GTM,2026-10-16T21:12:59-04:00,2026-10-16T21:12:59-04:00,0,2026-11-20,2026-12-16,2026-12-16,0
 anthropic,greenhouse,4563311008,"Technical Program Manager, Science Strategy & Communications","Product, Design & Programs",2026-10-16T18:10:03-04:00,2026-10-16T18:10:03-04:00,0,2026-11-20,2026-12-16,,0
 anthropic,greenhouse,4563399008,"Applied AI Architect, Public Sector (State & Local Government)",Engineering,2026-11-03T15:24:13-05:00,2026-11-03T15:24:13-05:00,0,2026-11-20,2026-12-16,,0
 anthropic,greenhouse,4563404008,"Applied AI Architect, Public Sector (Federal Civilan)",Engineering,2026-10-22T21:53:49-04:00,2026-10-22T21:53:49-04:00,0,2026-11-20,2026-12-16,,0
@@ -529,12 +529,12 @@ anthropic,greenhouse,4570475008,Energy Supply  Lead - Power Supply and PPA ,Engi
 anthropic,greenhouse,4570563008,"Manager, Enterprise Sales, DACH & CEE",Sales & GTM,2026-11-02T05:05:00-05:00,2026-11-02T05:05:00-05:00,0,2026-11-20,2026-11-29,2026-12-01,0
 anthropic,greenhouse,4571047008,"Product Marketing Manager, Knowledge Work - Enterprise",Marketing & Comms,2026-11-09T16:12:27-05:00,2026-11-09T16:12:27-05:00,0,2026-11-20,2026-12-11,2026-12-12,0
 anthropic,greenhouse,4571250008,Partner Account Manager - France,Sales & GTM,2026-11-06T11:53:51-05:00,2026-11-06T11:53:51-05:00,0,2026-11-20,2026-11-29,2026-12-01,0
-anthropic,greenhouse,4571290008,"Business Recruiter, London",People,2026-11-04T11:27:36-05:00,2026-11-04T11:27:36-05:00,0,2026-11-20,2026-12-16,,0
-anthropic,greenhouse,4571298008,Business Recruiter,People,2026-11-04T13:40:55-05:00,2026-11-04T13:40:55-05:00,0,2026-11-20,2026-12-16,,0
+anthropic,greenhouse,4571290008,"Business Recruiter, London",People,2026-11-04T11:27:36-05:00,2026-11-04T11:27:36-05:00,0,2026-11-20,2026-12-16,2026-12-16,0
+anthropic,greenhouse,4571298008,Business Recruiter,People,2026-11-04T13:40:55-05:00,2026-11-04T13:40:55-05:00,0,2026-11-20,2026-12-16,2026-12-16,0
 anthropic,greenhouse,4571449008,"Applied AI Architect, Beneficial Deployments (Global & Public Health)",Engineering,2026-11-03T15:54:35-05:00,2026-11-03T15:54:35-05:00,0,2026-11-20,2026-12-16,,0
 anthropic,greenhouse,4571632008,"Manager, Forward Deployed Engineering",Engineering,2026-11-04T05:14:43-05:00,2026-11-04T05:14:43-05:00,0,2026-11-20,2026-12-16,,0
 anthropic,greenhouse,4571989008,"Applied AI Architect, Partnerships",Engineering,2026-11-04T06:36:20-05:00,2026-11-04T06:36:20-05:00,0,2026-11-20,2026-12-16,,0
-anthropic,greenhouse,4572129008,Web Design Manager,Marketing & Comms,2026-11-06T15:36:04-05:00,2026-11-06T15:36:04-05:00,0,2026-11-20,2026-12-16,,0
+anthropic,greenhouse,4572129008,Web Design Manager,Marketing & Comms,2026-11-06T15:36:04-05:00,2026-11-06T15:36:04-05:00,0,2026-11-20,2026-12-16,2026-12-16,0
 anthropic,greenhouse,4572194008,"Public Policy, Strategic Advisory ","Legal, Policy & Compliance",2026-11-05T19:03:42-05:00,2026-11-05T19:03:42-05:00,0,2026-11-20,2026-12-14,2026-12-15,0
 anthropic,greenhouse,4572230008,"Applied AI Architect, International Policy",Engineering,2026-11-06T12:43:11-05:00,2026-11-06T12:43:11-05:00,0,2026-11-20,2026-12-11,2026-12-12,0
 anthropic,greenhouse,4572232008,"Applied AI Architect, Democratic Partnerships ",Engineering,2026-11-06T12:43:55-05:00,2026-11-06T12:43:55-05:00,0,2026-11-20,2026-12-16,,0
@@ -542,7 +542,7 @@ anthropic,greenhouse,4572241008,"Scaled Account Manager, Beneficial Deployments"
 anthropic,greenhouse,4572305008,"Manager, Enterprise Sales - Industries, ANZ",Sales & GTM,2026-11-14T00:18:57-05:00,2026-11-14T00:18:57-05:00,0,2026-11-20,2026-12-16,,0
 anthropic,greenhouse,4572314008,"Partner Marketing Lead, APAC",Marketing & Comms,2026-11-13T12:32:06-05:00,2026-11-13T12:32:06-05:00,0,2026-11-20,2026-12-16,,0
 anthropic,greenhouse,4572583008,"Recruiter, GTM  - Seoul",People,2026-11-06T03:13:34-05:00,2026-11-06T03:13:34-05:00,0,2026-11-20,2026-12-16,,0
-anthropic,greenhouse,4572634008,"Partner Marketing Manager, Cloud Partners EMEA",Marketing & Comms,2026-11-17T08:28:19-05:00,2026-11-17T08:28:19-05:00,0,2026-11-20,2026-12-16,,0
+anthropic,greenhouse,4572634008,"Partner Marketing Manager, Cloud Partners EMEA",Marketing & Comms,2026-11-17T08:28:19-05:00,2026-11-17T08:28:19-05:00,0,2026-11-20,2026-12-16,2026-12-16,0
 anthropic,greenhouse,4572639008,"Manager, Account Executive",Sales & GTM,2026-11-19T00:55:15-05:00,2026-11-19T00:55:15-05:00,0,2026-11-20,2026-12-16,,0
 anthropic,greenhouse,4572882008,"Legal Specialist, Law Enforcement","Legal, Policy & Compliance",2026-11-06T20:19:27-05:00,2026-11-06T20:19:27-05:00,0,2026-11-20,2026-12-06,2026-12-08,0
 anthropic,greenhouse,4573176008,"National Security Lead, APAC","Legal, Policy & Compliance",2026-11-08T22:49:33-05:00,2026-11-08T22:49:33-05:00,0,2026-11-20,2026-12-03,2026-12-04,0
@@ -554,8 +554,8 @@ anthropic,greenhouse,4573364008,"Finance Systems Lead, International",Finance,20
 anthropic,greenhouse,4573543008,"Strategic Partner Development, Product Partnerships ","Product, Design & Programs",2026-11-06T17:38:20-05:00,2026-11-06T17:38:20-05:00,0,2026-11-20,2026-12-16,,0
 anthropic,greenhouse,4573925008,Applied AI Architect,Engineering,2026-11-09T01:47:38-05:00,2026-11-09T01:47:38-05:00,0,2026-11-20,2026-12-16,,0
 anthropic,greenhouse,4573926008,"Security Engineer, RF and Technical Surveillance Countermeasures",Security & Trust,2026-11-10T14:30:58-05:00,2026-11-10T14:30:58-05:00,0,2026-11-20,2026-12-16,,0
-anthropic,greenhouse,4574216008,"Customer Marketing Lead, Startups Program",Marketing & Comms,2026-11-12T18:47:11-05:00,2026-11-12T18:47:11-05:00,0,2026-11-20,2026-12-16,,0
-anthropic,greenhouse,4574356008,"Research Engineer, AI Monitoring",Security & Trust,2026-11-16T16:28:41-05:00,2026-11-16T16:28:41-05:00,0,2026-11-20,2026-12-16,,0
+anthropic,greenhouse,4574216008,"Customer Marketing Lead, Startups Program",Marketing & Comms,2026-11-12T18:47:11-05:00,2026-11-12T18:47:11-05:00,0,2026-11-20,2026-12-16,2026-12-16,0
+anthropic,greenhouse,4574356008,"Research Engineer, AI Monitoring",Security & Trust,2026-11-16T16:28:41-05:00,2026-11-16T16:28:41-05:00,0,2026-11-20,2026-12-16,2026-12-16,0
 anthropic,greenhouse,4574380008,"Security Risk & Compliance, SOX IT ",Security & Trust,2026-11-09T20:08:08-05:00,2026-11-09T20:08:08-05:00,0,2026-11-20,2026-12-16,,0
 anthropic,greenhouse,4574453008,"Product Manager, Seller Experience ","Product, Design & Programs",2026-11-10T16:04:21-05:00,2026-11-10T16:04:21-05:00,0,2026-11-20,2026-12-16,,0
 anthropic,greenhouse,4574479008,"Staff+ Software Engineer, Consumer","Product, Design & Programs",2026-11-13T13:51:11-05:00,2026-11-13T13:51:11-05:00,0,2026-11-20,2026-12-16,,0
@@ -795,23 +795,34 @@ anthropic,greenhouse,4588647008,"Manager, Applied AI, Beneficial Deployments (Gl
 anthropic,greenhouse,4588782008,"Workday Business Systems Analyst, PATT",People,2026-12-14T22:51:40-05:00,2026-12-14T22:51:40-05:00,0,2026-12-15,2026-12-16,,0
 anthropic,greenhouse,4588816008,Cybersecurity Sales Specialist,Sales & GTM,2026-12-13T23:58:04-05:00,2026-12-13T23:58:04-05:00,0,2026-12-15,2026-12-16,,0
 anthropic,greenhouse,4588817008,Cybersecurity Sales Specialist,Sales & GTM,2026-12-13T23:32:37-05:00,2026-12-13T23:32:37-05:00,0,2026-12-15,2026-12-16,,0
-anthropic,greenhouse,4588942008,Head of Partnerships - Northern Europe,Sales & GTM,2026-12-14T06:49:38-05:00,2026-12-14T06:49:38-05:00,0,2026-12-15,2026-12-16,,0
+anthropic,greenhouse,4588942008,Head of Partnerships - Northern Europe,Sales & GTM,2026-12-14T06:49:38-05:00,2026-12-14T06:49:38-05:00,0,2026-12-15,2026-12-16,2026-12-16,0
 anthropic,greenhouse,4588943008,"Head of Partnerships - Southern Europe, Middle East & Africa",Sales & GTM,2026-12-14T06:56:38-05:00,2026-12-14T06:56:38-05:00,0,2026-12-15,2026-12-16,,0
 anthropic,greenhouse,4588980008,Applied AI Architect,Engineering,2026-12-14T05:40:26-05:00,2026-12-14T05:40:26-05:00,0,2026-12-15,2026-12-16,,0
 anthropic,greenhouse,4589026008,"Staff+ Research Engineer, RL Data",Research & ML,2026-12-14T09:59:08-05:00,2026-12-14T09:59:08-05:00,0,2026-12-15,2026-12-16,,0
 anthropic,greenhouse,4589445008,Strategic Operations Manager,Security & Trust,2026-12-14T19:35:43-05:00,2026-12-14T19:35:43-05:00,0,2026-12-15,2026-12-16,,0
 anthropic,greenhouse,4589462008,"Strategic Business Development Lead, Cyber",Sales & GTM,2026-12-14T19:03:59-05:00,2026-12-14T19:03:59-05:00,0,2026-12-15,2026-12-16,,0
+anthropic,greenhouse,4582730008,Business Development Representative,Sales & GTM,2026-12-16T12:08:48-05:00,2026-12-16T12:08:48-05:00,0,2026-12-16,2026-12-16,,0
+anthropic,greenhouse,4584121008,"Policy Development, Technical AI Governance","Legal, Policy & Compliance",2026-12-16T12:57:32-05:00,2026-12-16T12:57:32-05:00,0,2026-12-16,2026-12-16,,0
+anthropic,greenhouse,4585959008,Business Value Advisor,Sales & GTM,2026-12-16T10:35:27-05:00,2026-12-16T10:35:27-05:00,0,2026-12-16,2026-12-16,,0
 anthropic,greenhouse,4586358008,"Enterprise Account Executive, Tech",Sales & GTM,2026-12-15T13:53:08-05:00,2026-12-15T13:53:08-05:00,0,2026-12-16,2026-12-16,,0
+anthropic,greenhouse,4587171008,"Corporate Finance & Strategy, Applied Research",Finance,2026-12-16T12:53:30-05:00,2026-12-16T12:53:30-05:00,0,2026-12-16,2026-12-16,,0
+anthropic,greenhouse,4587445008,"Product Finance, Enterprise  & Verticals",Finance,2026-12-16T14:18:32-05:00,2026-12-16T14:18:32-05:00,0,2026-12-16,2026-12-16,,0
+anthropic,greenhouse,4588646008,"Finance & Strategy Compute, Non-Accelerator",Finance,2026-12-16T13:45:23-05:00,2026-12-16T13:45:23-05:00,0,2026-12-16,2026-12-16,,0
+anthropic,greenhouse,4588945008,"Product Policy Manager, Customer Engagement",Security & Trust,2026-12-16T12:24:00-05:00,2026-12-16T12:24:00-05:00,0,2026-12-16,2026-12-16,,0
 anthropic,greenhouse,4589140008,"Program Manager, Equity Programs",Finance,2026-12-15T15:07:13-05:00,2026-12-15T15:07:13-05:00,0,2026-12-16,2026-12-16,,0
 anthropic,greenhouse,4589209008,Legal Operations Engineer,"Legal, Policy & Compliance",2026-12-15T18:16:24-05:00,2026-12-15T18:16:24-05:00,0,2026-12-16,2026-12-16,,0
 anthropic,greenhouse,4589463008,Transaction Specialist,Sales & GTM,2026-12-15T10:30:02-05:00,2026-12-15T10:30:02-05:00,0,2026-12-16,2026-12-16,,0
 anthropic,greenhouse,4589465008,Scaled Adoption Manager,Sales & GTM,2026-12-15T10:30:26-05:00,2026-12-15T10:30:26-05:00,0,2026-12-16,2026-12-16,,0
 anthropic,greenhouse,4589467008,"Finance Systems Analyst, Tax",Finance,2026-12-15T11:55:33-05:00,2026-12-15T11:55:33-05:00,0,2026-12-16,2026-12-16,,0
+anthropic,greenhouse,4589712008,"Global Head of Design, Engineering, and Construction ",Security & Trust,2026-12-16T14:37:20-05:00,2026-12-16T14:37:20-05:00,0,2026-12-16,2026-12-16,,0
 anthropic,greenhouse,4589721008,Scaled Enablement Program Manager,Sales & GTM,2026-12-15T15:55:21-05:00,2026-12-15T15:55:21-05:00,0,2026-12-16,2026-12-16,,0
 anthropic,greenhouse,4589759008,"Director, State & Local Tax",Finance,2026-12-15T18:22:23-05:00,2026-12-15T18:22:23-05:00,0,2026-12-16,2026-12-16,,0
 anthropic,greenhouse,4589785008,"Customer Program Manager, Campaigns",Marketing & Comms,2026-12-15T13:50:49-05:00,2026-12-15T13:50:49-05:00,0,2026-12-16,2026-12-16,,0
 anthropic,greenhouse,4589786008,"Policy Development, Safety Practices & Standards","Legal, Policy & Compliance",2026-12-15T14:50:43-05:00,2026-12-15T14:50:43-05:00,0,2026-12-16,2026-12-16,,0
 anthropic,greenhouse,4590054008,"SOX and Internal Audit Lead, IT",Finance,2026-12-15T18:27:54-05:00,2026-12-15T18:27:54-05:00,0,2026-12-16,2026-12-16,,0
+anthropic,greenhouse,4590107008,"Corporate Finance & Strategy, Equity FP&A",Finance,2026-12-16T12:25:26-05:00,2026-12-16T12:25:26-05:00,0,2026-12-16,2026-12-16,,0
+anthropic,greenhouse,4590108008,"SOX and Internal Audit, Order-to-Cash",Finance,2026-12-16T12:00:15-05:00,2026-12-16T12:00:15-05:00,0,2026-12-16,2026-12-16,,0
+anthropic,greenhouse,4590217008,"Research Scientist, Life Sciences (Infectious Disease)",Research & ML,2026-12-16T15:21:40-05:00,2026-12-16T15:21:40-05:00,0,2026-12-16,2026-12-16,,0
 binance,greenhouse,4533857101,PR KOL Specialist - MENA,Sales & GTM,2026-10-14T00:44:33-04:00,2026-10-14T00:44:33-04:00,0,2026-11-20,2026-12-16,,0
 binance,greenhouse,4533863101,Senior Cloud AI Engineer (Legal Product),Security & Trust,2026-10-13T21:35:55-04:00,2026-10-13T21:35:55-04:00,0,2026-11-20,2026-12-16,,1
 binance,greenhouse,4533872101,Backend Engineer (Java) -Trading,Engineering,2026-10-13T21:35:40-04:00,2026-10-13T21:35:40-04:00,0,2026-11-20,2026-12-16,,0
@@ -864,7 +875,7 @@ binance,greenhouse,4534005101,"Manager, Card Business Development & Operations",
 binance,greenhouse,4534007101,"Senior Manager, Global Card Business Development & Operations",Sales & GTM,2026-10-13T21:53:23-04:00,2026-10-13T21:53:23-04:00,0,2026-11-20,2026-12-16,,0
 binance,greenhouse,4534012101,User Growth & Lifecycle Marketing Manager,Sales & GTM,2026-10-13T21:54:08-04:00,2026-10-13T21:54:08-04:00,0,2026-11-20,2026-12-14,2026-12-15,0
 binance,greenhouse,4534013101,Global Product Marketing Lead,Marketing & Comms,2026-10-16T05:25:28-04:00,2026-10-16T05:25:28-04:00,0,2026-11-20,2026-12-16,,0
-binance,greenhouse,4534015101,AI Product Manager,"Product, Design & Programs",2026-10-13T23:36:33-04:00,2026-10-13T23:36:33-04:00,0,2026-11-20,2026-12-16,,0
+binance,greenhouse,4534015101,AI Product Manager,"Product, Design & Programs",2026-10-13T23:36:33-04:00,2026-10-13T23:36:33-04:00,0,2026-11-20,2026-12-16,2026-12-16,0
 binance,greenhouse,4534016101,"Product Manager, Trading Systems（APAC - Remote)","Product, Design & Programs",2026-10-13T22:39:13-04:00,2026-10-13T22:39:13-04:00,0,2026-11-20,2026-12-16,,0
 binance,greenhouse,4534018101,Graphic Designer Contractor - Gulf Binance,Sales & GTM,2026-10-14T00:50:48-04:00,2026-10-14T00:50:48-04:00,0,2026-11-20,2026-12-16,,1
 binance,greenhouse,4534019101,Head of Operations – Australia & New Zealand (ANZ),Sales & GTM,2026-11-02T01:59:48-05:00,2026-11-02T01:59:48-05:00,0,2026-11-20,2026-11-24,2026-11-24,0
@@ -901,7 +912,7 @@ binance,greenhouse,4534082101,AI Agent  Engineer,Data & Analytics,2026-10-13T22:
 binance,greenhouse,4534083101,Business Development Manager - Web3 Wallet,Engineering,2026-10-13T22:33:45-04:00,2026-10-13T22:33:45-04:00,0,2026-11-20,2026-11-24,2026-11-25,0
 binance,greenhouse,4534085101,"Java Backend Engineer, Global Travel Rule (GTR)",Engineering,2026-10-13T22:34:05-04:00,2026-10-13T22:34:05-04:00,0,2026-11-20,2026-12-16,,0
 binance,greenhouse,4534087101,"Android Engineer, Futures",Engineering,2026-10-13T23:42:58-04:00,2026-10-13T23:42:58-04:00,0,2026-11-20,2026-12-16,,0
-binance,greenhouse,4534088101,"Backend Engineer, Java - Web 3 Wallet",Engineering,2026-10-12T12:12:38-04:00,2026-10-12T12:12:38-04:00,0,2026-11-20,2026-12-16,,0
+binance,greenhouse,4534088101,"Backend Engineer, Java - Web 3 Wallet",Engineering,2026-10-12T12:12:38-04:00,2026-10-12T12:12:38-04:00,0,2026-11-20,2026-12-16,2026-12-16,0
 binance,greenhouse,4534090101,Algorithm Engineer - Search & Recommendation（APAC - Remote),Data & Analytics,2026-10-19T10:46:22-04:00,2026-10-19T10:46:22-04:00,0,2026-11-20,2026-12-16,,0
 binance,greenhouse,4534092101,"Financial Data Engineer, AI/LLM",Data & Analytics,2026-10-13T22:33:22-04:00,2026-10-13T22:33:22-04:00,0,2026-11-20,2026-12-16,,0
 binance,greenhouse,4534093101,Product Manager - VIP/Institution,"Product, Design & Programs",2026-10-13T23:36:05-04:00,2026-10-13T23:36:05-04:00,0,2026-11-20,2026-12-14,2026-12-15,0
@@ -1074,7 +1085,7 @@ binance,greenhouse,4656114101,Corporate Governance Lead & Company Secretary,"Leg
 binance,greenhouse,4657328101,"Lifecycle Marketing Manager, North LATAM",Sales & GTM,2026-12-01T01:20:41-05:00,2026-12-01T01:20:41-05:00,0,2026-12-02,2026-12-16,,0
 binance,greenhouse,4659443101,"Campaign Manager, LATAM",Sales & GTM,2026-12-01T01:20:10-05:00,2026-12-01T01:20:10-05:00,0,2026-12-02,2026-12-16,,0
 binance,greenhouse,4657339101,Senior Security Architect - SPIFFE / SPIRE,IT & Business Systems,2026-12-03T02:32:34-05:00,2026-12-03T02:32:34-05:00,0,2026-12-03,2026-12-16,,0
-binance,greenhouse,4660070101,AI Evaluation Product Manager,"Product, Design & Programs",2026-12-03T02:32:58-05:00,2026-12-03T02:32:58-05:00,0,2026-12-03,2026-12-16,,0
+binance,greenhouse,4660070101,AI Evaluation Product Manager,"Product, Design & Programs",2026-12-03T02:32:58-05:00,2026-12-03T02:32:58-05:00,0,2026-12-03,2026-12-16,2026-12-16,0
 binance,greenhouse,4660300101,"Senior Operations Manager, Equities - APAC Remote",Operations & Support,2026-12-02T22:09:28-05:00,2026-12-02T22:09:28-05:00,0,2026-12-03,2026-12-16,,0
 binance,greenhouse,4660419101,"Senior Internal Auditor – QA, Methodology and Reporting Lead","Legal, Policy & Compliance",2026-12-03T09:43:46-05:00,2026-12-03T09:43:46-05:00,0,2026-12-03,2026-12-16,,0
 binance,greenhouse,4660940101,"Treasury & Clearing Specialist, Kazakhstan",Finance,2026-12-03T09:53:32-05:00,2026-12-03T09:53:32-05:00,0,2026-12-03,2026-12-16,,0
@@ -1100,7 +1111,7 @@ binance,greenhouse,4668665101,Binance Accelerator Program - Creator Partnership 
 binance,greenhouse,4533866101,"PR Manager, Pakistan",Sales & GTM,2026-10-14T00:42:56-04:00,2026-10-14T00:42:56-04:00,0,2026-12-15,2026-12-16,,0
 binance,greenhouse,4655400101,Customer Service Representative ( French & English),Operations & Support,2026-12-14T05:34:16-05:00,2026-12-14T05:34:16-05:00,0,2026-12-15,2026-12-16,,0
 binance,greenhouse,4659504101,Senior QC Specialist,"Legal, Policy & Compliance",2026-12-14T23:33:41-05:00,2026-12-14T23:33:41-05:00,0,2026-12-15,2026-12-16,,0
-binance,greenhouse,4660483101,"Product Manager, On-chain Trading (DEX & CEX-DEX)","Product, Design & Programs",2026-12-15T04:08:03-05:00,2026-12-15T04:08:03-05:00,0,2026-12-15,2026-12-16,,0
+binance,greenhouse,4660483101,"Product Manager, On-chain Trading (DEX & CEX-DEX)","Product, Design & Programs",2026-12-15T04:08:03-05:00,2026-12-15T04:08:03-05:00,0,2026-12-15,2026-12-16,2026-12-16,0
 binance,greenhouse,4660552101,Customer Service Representative (Arabic & English),Operations & Support,2026-12-14T15:22:28-05:00,2026-12-14T15:22:28-05:00,0,2026-12-15,2026-12-16,,0
 binance,greenhouse,4667742101,"Security Engineer, Application Security & Penetration Testing (APAC Remote)",Engineering,2026-12-14T02:34:08-05:00,2026-12-14T02:34:08-05:00,0,2026-12-15,2026-12-16,,0
 binance,greenhouse,4668337101,IT Support Engineer,IT & Business Systems,2026-12-14T04:48:18-05:00,2026-12-14T04:48:18-05:00,0,2026-12-15,2026-12-16,,0
@@ -1109,8 +1120,11 @@ binance,greenhouse,4669697101,Global Head of Brand Marketing,Marketing & Comms,2
 binance,greenhouse,4670226101,Binance Accelerator Program - Business Operations (Binance Pay),Sales & GTM,2026-12-14T05:23:52-05:00,2026-12-14T05:23:52-05:00,0,2026-12-15,2026-12-16,,0
 binance,greenhouse,4658137101,Senior Privacy Counsel,"Legal, Policy & Compliance",2026-12-15T23:32:10-05:00,2026-12-15T23:32:10-05:00,0,2026-12-16,2026-12-16,,0
 binance,greenhouse,4658545101,Product Marketing Manager,Marketing & Comms,2026-12-15T07:22:12-05:00,2026-12-15T07:22:12-05:00,0,2026-12-16,2026-12-16,,0
+binance,greenhouse,4659438101,Events & Community Intern(Brazil),Sales & GTM,2026-12-16T04:16:14-05:00,2026-12-16T04:16:14-05:00,0,2026-12-16,2026-12-16,,0
 binance,greenhouse,4667769101,KOC BD & Operations Specialist- APAC,Sales & GTM,2026-12-15T21:23:19-05:00,2026-12-15T21:23:19-05:00,0,2026-12-16,2026-12-16,,0
 binance,greenhouse,4668527101,Customer Service Representative ( Ukrainian & English),Operations & Support,2026-12-15T06:04:53-05:00,2026-12-15T06:04:53-05:00,0,2026-12-16,2026-12-16,,0
+binance,greenhouse,4670793101,User Journey Operations Specialist,Marketing & Comms,2026-12-16T04:36:35-05:00,2026-12-16T04:36:35-05:00,0,2026-12-16,2026-12-16,,0
+binance,greenhouse,4671212101,Finance Manager (Pakistan),Finance,2026-12-16T05:47:35-05:00,2026-12-16T05:47:35-05:00,0,2026-12-16,2026-12-16,,0
 deliveroo,greenhouse,3412549,Senior Software Engineer (Fullstack) - Merchant EMEA,Engineering,2026-09-28T04:54:05-04:00,2026-09-28T04:54:05-04:00,0,2026-11-20,2026-11-26,2026-11-27,0
 deliveroo,greenhouse,3451540,Engineering Manager - Cx App Foundations,Engineering,2026-10-28T13:24:00-04:00,2026-10-28T13:24:00-04:00,0,2026-11-20,2026-12-14,2026-12-15,0
 deliveroo,greenhouse,3519753,"Tax Manager, Direct Tax",Finance,2026-10-29T02:43:25-04:00,2026-10-29T02:43:25-04:00,0,2026-11-20,2026-12-03,2026-12-04,0
@@ -1130,7 +1144,7 @@ deliveroo,greenhouse,3549994,New Partner Experience Advisor - Mandarin Speaking,
 deliveroo,greenhouse,3549997,Account Manager,Sales & GTM,2026-09-18T09:56:43-04:00,2026-09-18T09:56:43-04:00,0,2026-11-20,2026-12-01,2026-12-02,0
 deliveroo,greenhouse,3549999,Staff Software Engineer,Engineering,2026-09-18T09:57:44-04:00,2026-09-18T09:57:44-04:00,0,2026-11-20,2026-12-16,,0
 deliveroo,greenhouse,3550002,Senior Software Engineer - iOS,Engineering,2026-09-18T09:57:54-04:00,2026-09-18T09:57:54-04:00,0,2026-11-20,2026-12-16,,0
-deliveroo,greenhouse,3550004,Business Development Manager - Perugia (12 months),Sales & GTM,2026-11-19T07:23:26-05:00,2026-11-19T07:23:26-05:00,0,2026-11-20,2026-12-16,,0
+deliveroo,greenhouse,3550004,Business Development Manager - Perugia (12 months),Sales & GTM,2026-11-19T07:23:26-05:00,2026-11-19T07:23:26-05:00,0,2026-11-20,2026-12-16,2026-12-16,0
 deliveroo,greenhouse,3550010,Finance and Strategy Senior Associate,Finance,2026-09-18T09:56:38-04:00,2026-09-18T09:56:38-04:00,0,2026-11-20,2026-12-16,,0
 deliveroo,greenhouse,3550013,"Account Manager (Bexleyheath/Orpington, Sidcup)",Sales & GTM,2026-11-04T10:56:37-05:00,2026-11-04T10:56:37-05:00,0,2026-11-20,2026-12-16,,0
 deliveroo,greenhouse,3550018,Software Engineer II - Android,Engineering,2026-10-07T18:05:05-04:00,2026-10-07T18:05:05-04:00,0,2026-11-20,2026-12-16,,0
@@ -1140,7 +1154,7 @@ deliveroo,greenhouse,3550038,Business Development Manager - Strasbourg (CDD 6 mo
 deliveroo,greenhouse,3550043,Senior Machine Learning Engineer - Search,Research & ML,2026-12-03T06:48:59-05:00,2026-09-18T09:58:09-04:00,2,2026-11-20,2026-12-16,,0
 deliveroo,greenhouse,3550044,Business Development Manager - Dubai,Sales & GTM,2026-10-12T02:25:01-04:00,2026-10-12T02:25:01-04:00,0,2026-11-20,2026-12-16,,0
 deliveroo,greenhouse,3550045,"Senior Software Engineer, Full-Stack - New Verticals",Engineering,2026-10-02T13:26:54-04:00,2026-10-02T13:26:54-04:00,0,2026-11-20,2026-12-16,,0
-deliveroo,greenhouse,3550048,SMB Account Manager - UKI,Sales & GTM,2026-09-18T09:56:31-04:00,2026-09-18T09:56:31-04:00,0,2026-11-20,2026-12-16,,0
+deliveroo,greenhouse,3550048,SMB Account Manager - UKI,Sales & GTM,2026-09-18T09:56:31-04:00,2026-09-18T09:56:31-04:00,0,2026-11-20,2026-12-16,2026-12-16,0
 deliveroo,greenhouse,3550057,Staff Software Engineer - Full-Stack,Engineering,2026-09-18T09:56:14-04:00,2026-09-18T09:56:14-04:00,0,2026-11-20,2026-12-16,,0
 deliveroo,greenhouse,3550058,Staff Product Designer,"Product, Design & Programs",2026-09-18T09:56:19-04:00,2026-09-18T09:56:19-04:00,0,2026-11-20,2026-12-03,2026-12-04,0
 deliveroo,greenhouse,3550059,Business Development Manager - Parma/Modena (12 months),Sales & GTM,2026-10-07T23:44:49-04:00,2026-10-07T23:44:49-04:00,0,2026-11-20,2026-12-16,,0
@@ -1165,7 +1179,7 @@ deliveroo,greenhouse,3551582,Sales Operations Analyst - UAE National,Sales & GTM
 deliveroo,greenhouse,3551593,Senior Security Operations Centre Specialist,Security & Trust,2026-10-16T09:36:09-04:00,2026-10-16T09:36:09-04:00,0,2026-11-20,2026-12-16,,0
 deliveroo,greenhouse,3551607,Mid Market Account Manager,Sales & GTM,2026-09-22T05:52:54-04:00,2026-09-22T05:52:54-04:00,0,2026-11-20,2026-12-14,2026-12-15,0
 deliveroo,greenhouse,3551617,Business Development Manager (Dutch Speaking),Sales & GTM,2026-09-18T09:48:21-04:00,2026-09-18T09:48:21-04:00,0,2026-11-20,2026-12-16,,1
-deliveroo,greenhouse,3551652,New Partner Experience Advisor - Dutch Speaking (Belgium Market),Sales & GTM,2026-10-09T10:38:18-04:00,2026-10-09T10:38:18-04:00,0,2026-11-20,2026-12-16,,0
+deliveroo,greenhouse,3551652,New Partner Experience Advisor - Dutch Speaking (Belgium Market),Sales & GTM,2026-10-09T10:38:18-04:00,2026-10-09T10:38:18-04:00,0,2026-11-20,2026-12-16,2026-12-16,0
 deliveroo,greenhouse,3551686,"Product Manager, Finance Engineering",Finance,2026-10-01T10:10:05-04:00,2026-10-01T10:10:05-04:00,0,2026-11-20,2026-12-16,,0
 deliveroo,greenhouse,3551702,"Staff Product Manager, Generative AI Platform","Product, Design & Programs",2026-10-20T07:49:26-04:00,2026-10-20T07:49:26-04:00,0,2026-11-20,2026-12-16,,0
 deliveroo,greenhouse,3551705,Software Engineer,Security & Trust,2026-09-18T09:48:07-04:00,2026-09-18T09:48:07-04:00,0,2026-11-20,2026-11-24,2026-11-25,0
@@ -1183,7 +1197,7 @@ deliveroo,greenhouse,3551836,"Senior Product Manager, Trust & Safety, Integrity 
 deliveroo,greenhouse,3551840,"Senior Marketing Manager, Commercial Marketing (Grocery & Retail)",Marketing & Comms,2026-11-03T10:11:41-05:00,2026-11-03T10:11:41-05:00,0,2026-11-20,2026-12-16,,0
 deliveroo,greenhouse,3551844,"Senior Marketing Manager, Commercial Marketing (Restaurants)",Marketing & Comms,2026-11-03T10:18:15-05:00,2026-11-03T10:18:15-05:00,0,2026-11-20,2026-12-16,,0
 deliveroo,greenhouse,3551845,"Marketing Manager, Merchant Marketing IT",Marketing & Comms,2026-09-21T05:01:48-04:00,2026-09-21T05:01:48-04:00,0,2026-11-20,2026-11-25,2026-11-26,0
-deliveroo,greenhouse,3551848,Senior Operations Associate - Grocery,Operations & Support,2026-10-09T07:41:34-04:00,2026-10-09T07:41:34-04:00,0,2026-11-20,2026-11-25,2026-11-26,0
+deliveroo,greenhouse,3551848,Senior Operations Associate - Grocery,Operations & Support,2026-10-09T07:41:34-04:00,2026-10-09T07:41:34-04:00,0,2026-11-20,2026-12-16,,1
 deliveroo,greenhouse,3551851,Business Systems Analyst - Workday Time Tracking & Absence Management,People,2026-11-13T06:07:26-05:00,2026-11-13T06:07:26-05:00,0,2026-11-20,2026-12-16,,0
 deliveroo,greenhouse,3551854,Account Management Lead - Editions France,Sales & GTM,2026-09-21T11:56:27-04:00,2026-09-21T11:56:27-04:00,0,2026-11-20,2026-12-16,,0
 deliveroo,greenhouse,3551859,"Golang Backend Engineer, Financial Product Fraud",Security & Trust,2026-09-29T04:52:49-04:00,2026-09-29T04:52:49-04:00,0,2026-11-20,2026-11-24,2026-11-25,0
@@ -1207,7 +1221,7 @@ deliveroo,greenhouse,3574543,"Commercial Manager, Host Kitchens",Sales & GTM,202
 deliveroo,greenhouse,3574575,"Consumer Growth, Strategy Manager",Sales & GTM,2026-10-08T05:35:54-04:00,2026-10-08T05:35:54-04:00,0,2026-11-20,2026-12-11,2026-12-12,0
 deliveroo,greenhouse,3574750,Business Development Manager Rome (Chinese Speaker),Sales & GTM,2026-10-07T13:31:24-04:00,2026-10-07T13:31:24-04:00,0,2026-11-20,2026-12-16,,0
 deliveroo,greenhouse,3574804,Senior Creative Project Manager -Fixed Term Contract ,Marketing & Comms,2026-10-13T06:06:49-04:00,2026-10-13T06:06:49-04:00,0,2026-11-20,2026-11-22,2026-11-24,0
-deliveroo,greenhouse,3579793,Compensation Partner,People,2026-10-12T11:01:52-04:00,2026-10-12T11:01:52-04:00,0,2026-11-20,2026-12-16,,0
+deliveroo,greenhouse,3579793,Compensation Partner,People,2026-10-12T11:01:52-04:00,2026-10-12T11:01:52-04:00,0,2026-11-20,2026-12-16,2026-12-16,0
 deliveroo,greenhouse,3579795,"Marketing Executive, Merchant Marketing, KW",Marketing & Comms,2026-10-13T08:03:39-04:00,2026-10-13T08:03:39-04:00,0,2026-11-20,2026-12-16,,0
 deliveroo,greenhouse,3579797,Senior Payroll Analyst,People,2026-11-23T12:05:19-05:00,2026-10-12T11:46:43-04:00,1,2026-11-20,2026-12-16,,0
 deliveroo,greenhouse,3580064,Corporate Service Centre Agent - French Speaking (Deliveroo for Work),Sales & GTM,2026-10-12T14:02:07-04:00,2026-10-12T14:02:07-04:00,0,2026-11-20,2026-12-08,2026-12-08,0
@@ -1262,7 +1276,7 @@ deliveroo,greenhouse,3618338,Operations Representative Compliance,Operations & S
 deliveroo,greenhouse,3618340,Senior Operations Representative Compliance,Operations & Support,2026-11-13T05:07:17-05:00,2026-11-13T05:07:17-05:00,0,2026-11-20,2026-12-16,,0
 deliveroo,greenhouse,3619194,Senior GRC Engineer,Security & Trust,2026-11-13T08:20:44-05:00,2026-11-13T08:20:44-05:00,0,2026-11-20,2026-12-14,2026-12-15,0
 deliveroo,greenhouse,3622410,Site Operations Associate (UAE National),Sales & GTM,2026-11-16T09:16:48-05:00,2026-11-16T09:16:48-05:00,0,2026-11-20,2026-12-16,,0
-deliveroo,greenhouse,3622478,Restaurant Marketing Associate,Marketing & Comms,2026-11-17T04:42:52-05:00,2026-11-17T04:42:52-05:00,0,2026-11-20,2026-12-16,,1
+deliveroo,greenhouse,3622478,Restaurant Marketing Associate,Marketing & Comms,2026-11-17T04:42:52-05:00,2026-11-17T04:42:52-05:00,0,2026-11-20,2026-12-16,2026-12-16,1
 deliveroo,greenhouse,3623066,Staff Motion Designer- Studio Central,"Product, Design & Programs",2026-11-17T16:29:50-05:00,2026-11-17T16:29:50-05:00,0,2026-11-20,2026-12-16,,0
 deliveroo,greenhouse,3623500,Commercial Account Executive (UAE National),Sales & GTM,2026-11-19T06:11:53-05:00,2026-11-19T06:11:53-05:00,0,2026-11-20,2026-12-16,,0
 deliveroo,greenhouse,3623501,"Head of Indirect Tax, EMEA",Finance,2026-11-19T12:33:15-05:00,2026-11-19T12:33:15-05:00,0,2026-11-20,2026-12-16,,0
@@ -1288,7 +1302,7 @@ deliveroo,greenhouse,3550049,New Partner Experience Advisor - French Speaking  ,
 deliveroo,greenhouse,3630953,Merchant Onboarding Specialist (Launcher),Operations & Support,2026-11-25T02:19:41-05:00,2026-11-25T02:19:41-05:00,0,2026-11-25,2026-12-16,,0
 deliveroo,greenhouse,3633015,"Senior Manager, Workforce Management",Other,2026-11-25T14:57:00-05:00,2026-11-25T14:57:00-05:00,0,2026-11-25,2026-11-25,2026-11-26,0
 deliveroo,greenhouse,3454847,Engineering Manager - Chat Platform,Engineering,2026-11-04T09:05:07-05:00,2026-11-04T09:05:07-05:00,0,2026-11-26,2026-12-16,,0
-deliveroo,greenhouse,3630141,UKI Value & Promotions Marketing Executive,Marketing & Comms,2026-11-26T06:00:22-05:00,2026-11-26T06:00:22-05:00,0,2026-11-26,2026-12-16,,0
+deliveroo,greenhouse,3630141,UKI Value & Promotions Marketing Executive,Marketing & Comms,2026-11-26T06:00:22-05:00,2026-11-26T06:00:22-05:00,0,2026-11-26,2026-12-16,2026-12-16,0
 deliveroo,greenhouse,3550052,Sales Development Representative - Part Time Role ,Sales & GTM,2026-11-27T12:13:45-05:00,2026-11-27T12:13:45-05:00,0,2026-11-27,2026-12-16,,0
 deliveroo,greenhouse,3550068,Senior Data Scientist - Business Operations,Data & Analytics,2026-09-18T09:56:06-04:00,2026-09-18T09:56:06-04:00,0,2026-11-27,2026-12-16,,1
 deliveroo,greenhouse,3564152,Corporate Account Manager,Marketing & Comms,2026-09-29T16:57:16-04:00,2026-09-29T16:57:16-04:00,0,2026-11-27,2026-12-14,2026-12-15,0
@@ -1296,7 +1310,7 @@ deliveroo,greenhouse,3634169,Business Development Manager - Nantes (CDD 6 mois),
 deliveroo,greenhouse,3634170,Field Based Business Development Executive (Mandarin Speaking) - South West,Engineering,2026-11-27T06:18:29-05:00,2026-11-27T06:18:29-05:00,0,2026-11-27,2026-12-16,,0
 deliveroo,greenhouse,3574539,Business Development Manager - Deliveroo for Work,Sales & GTM,2026-10-07T10:08:38-04:00,2026-10-07T10:08:38-04:00,0,2026-11-29,2026-12-11,2026-12-12,0
 deliveroo,greenhouse,3549964,Senior Data Scientist (Economist) ,Data & Analytics,2026-09-30T04:27:55-04:00,2026-09-30T04:27:55-04:00,0,2026-12-01,2026-12-16,,0
-deliveroo,greenhouse,3633802,Associate Vendor Manager- fixed term contract (12 months),Other,2026-11-26T07:57:09-05:00,2026-11-26T07:57:09-05:00,0,2026-12-01,2026-12-16,,0
+deliveroo,greenhouse,3633802,Associate Vendor Manager- fixed term contract (12 months),Other,2026-11-26T07:57:09-05:00,2026-11-26T07:57:09-05:00,0,2026-12-01,2026-12-16,2026-12-16,0
 deliveroo,greenhouse,3640651,Engineering Manager- (Market Accelerator),Engineering,2026-11-30T05:04:44-05:00,2026-11-30T05:04:44-05:00,0,2026-12-01,2026-12-16,,0
 deliveroo,greenhouse,3640732,"Associate Counsel, Commercial","Legal, Policy & Compliance",2026-11-30T13:23:45-05:00,2026-11-30T13:23:45-05:00,0,2026-12-01,2026-12-16,,0
 deliveroo,greenhouse,3635039,Business Development Manager - Toulouse,Sales & GTM,2026-12-01T11:01:22-05:00,2026-12-01T11:01:22-05:00,0,2026-12-02,2026-12-16,,0
@@ -1314,7 +1328,7 @@ deliveroo,greenhouse,3653011,Staff Machine Learning Engineer - Search,Research &
 deliveroo,greenhouse,3653332,Business Development Manager - Greater London,Sales & GTM,2026-12-04T13:24:20-05:00,2026-12-04T13:24:20-05:00,0,2026-12-04,2026-12-06,2026-12-08,0
 deliveroo,greenhouse,3551524,Network Engineer,IT & Business Systems,2026-12-14T11:25:12-05:00,2026-12-08T11:20:24-05:00,1,2026-12-08,2026-12-16,,0
 deliveroo,greenhouse,3551525,Senior Network Engineer,IT & Business Systems,2026-12-14T11:24:28-05:00,2026-12-08T11:40:14-05:00,1,2026-12-08,2026-12-16,,0
-deliveroo,greenhouse,3551640,Site Manager,Operations & Support,2026-12-07T05:44:16-05:00,2026-12-07T05:44:16-05:00,0,2026-12-08,2026-12-16,,0
+deliveroo,greenhouse,3551640,Site Manager,Operations & Support,2026-12-07T05:44:16-05:00,2026-12-07T05:44:16-05:00,0,2026-12-08,2026-12-16,2026-12-16,0
 deliveroo,greenhouse,3641052,Staff Software Engineer- (Market Accelerator),Engineering,2026-12-08T13:17:59-05:00,2026-12-08T13:17:59-05:00,0,2026-12-08,2026-12-16,,0
 deliveroo,greenhouse,3641053,Software Engineer- (Market Accelerator),Engineering,2026-12-07T04:44:27-05:00,2026-12-07T04:44:27-05:00,0,2026-12-08,2026-12-16,,0
 deliveroo,greenhouse,3646730,Senior Software Engineer- (Market Accelerator),Engineering,2026-12-07T01:56:49-05:00,2026-12-07T01:56:49-05:00,0,2026-12-08,2026-12-16,,0
@@ -1341,9 +1355,18 @@ deliveroo,greenhouse,3678202,Key Account Associate,Sales & GTM,2026-12-14T07:37:
 deliveroo,greenhouse,3678213,"Strategy & Program Lead, Middle East",Sales & GTM,2026-12-15T03:06:06-05:00,2026-12-15T03:06:06-05:00,0,2026-12-15,2026-12-16,,0
 deliveroo,greenhouse,3678217,"Strategy & Program Manager, Middle East",Sales & GTM,2026-12-15T03:16:39-05:00,2026-12-15T03:16:39-05:00,0,2026-12-15,2026-12-16,,0
 deliveroo,greenhouse,3678315,"Senior Product Manager, New Ventures",Engineering,2026-12-14T13:17:58-05:00,2026-12-14T13:17:58-05:00,0,2026-12-15,2026-12-16,,0
+deliveroo,greenhouse,3549955,Engineering Manager - Catalog Enrichment,Engineering,2026-12-16T10:16:14-05:00,2026-12-16T10:16:14-05:00,0,2026-12-16,2026-12-16,,0
+deliveroo,greenhouse,3550028,Senior Analytics Engineer,Engineering,2026-10-01T03:22:41-04:00,2026-10-01T03:22:41-04:00,0,2026-12-16,2026-12-16,,0
 deliveroo,greenhouse,3551565,Mid-Weight Designer - Kuwaiti National Only,Marketing & Comms,2026-09-18T09:48:45-04:00,2026-09-18T09:48:45-04:00,0,2026-12-16,2026-12-16,,0
 deliveroo,greenhouse,3551597,Security Operations Centre Specialist II,Security & Trust,2026-09-23T04:24:06-04:00,2026-09-23T04:24:06-04:00,0,2026-12-16,2026-12-16,,0
-deliveroo,greenhouse,3679404,Business Development Manager,Sales & GTM,2026-12-15T15:52:27-05:00,2026-12-15T15:52:27-05:00,0,2026-12-16,2026-12-16,,0
+deliveroo,greenhouse,3679398,Senior Technical Programme Manager,"Product, Design & Programs",2026-12-16T14:36:26-05:00,2026-12-16T14:36:26-05:00,0,2026-12-16,2026-12-16,,0
+deliveroo,greenhouse,3679404,Business Development Manager,Sales & GTM,2026-12-15T15:52:27-05:00,2026-12-15T15:52:27-05:00,0,2026-12-16,2026-12-16,2026-12-16,0
+deliveroo,greenhouse,3679695,"Head of New Vertical, Italy – 3P (Grocery & Retail)",Other,2026-12-16T07:54:53-05:00,2026-12-16T07:54:53-05:00,0,2026-12-16,2026-12-16,,0
+deliveroo,greenhouse,3680008,Country Manager,Other,2026-12-16T03:35:09-05:00,2026-12-16T03:35:09-05:00,0,2026-12-16,2026-12-16,,0
+deliveroo,greenhouse,3680520,"Partner Marketing Manager, Restaurants",Marketing & Comms,2026-12-16T11:36:45-05:00,2026-12-16T11:36:45-05:00,0,2026-12-16,2026-12-16,,0
+deliveroo,greenhouse,3680530,"Senior Product Owner, Core Workday HCM",People,2026-12-16T10:50:43-05:00,2026-12-16T10:50:43-05:00,0,2026-12-16,2026-12-16,,0
+deliveroo,greenhouse,3680533,"Senior Product Owner, Workforce Management, Absence & Payroll",People,2026-12-16T10:53:55-05:00,2026-12-16T10:53:55-05:00,0,2026-12-16,2026-12-16,,0
+deliveroo,greenhouse,3680534,"Marketing Manager, New Customer & Early Life Promo & Lifecycle",Marketing & Comms,2026-12-16T08:52:37-05:00,2026-12-16T08:52:37-05:00,0,2026-12-16,2026-12-16,,0
 okta,greenhouse,3060177,"Sales Development Representative, French ",Sales & GTM,2025-04-28T10:51:49-04:00,2025-04-28T10:51:49-04:00,0,2026-11-20,2026-12-06,2026-12-08,0
 okta,greenhouse,3073536,Sales Development Representative - Benelux,Sales & GTM,2025-02-13T03:41:47-05:00,2025-02-13T03:41:47-05:00,0,2026-11-20,2026-12-06,2026-12-08,0
 okta,greenhouse,3085639,"Staff Site Reliability Engineer, Security- GCP",Security & Trust,2025-02-28T06:01:54-05:00,2025-02-28T06:01:54-05:00,0,2026-11-20,2026-12-16,,0
@@ -1354,7 +1377,7 @@ okta,greenhouse,3180041,"Sales Development Representative, Central",Sales & GTM,
 okta,greenhouse,3180051,"Sales Development Representative, East",Sales & GTM,2025-07-02T18:13:35-04:00,2025-07-02T18:13:35-04:00,0,2026-11-20,2026-12-03,2026-12-04,0
 okta,greenhouse,3180081,"Sales Development Representative, Toronto",Sales & GTM,2025-06-26T12:42:27-04:00,2025-06-26T12:42:27-04:00,0,2026-11-20,2026-12-03,2026-12-04,0
 okta,greenhouse,3180090,"Sales Development Representative, Latin America",Sales & GTM,2025-10-22T17:12:32-04:00,2025-10-22T17:12:32-04:00,0,2026-11-20,2026-12-16,,0
-okta,greenhouse,3202662,"Solutions Engineer, Okta",Sales & GTM,2025-07-24T17:01:01-04:00,2025-07-24T17:01:01-04:00,0,2026-11-20,2026-12-16,,0
+okta,greenhouse,3202662,"Solutions Engineer, Okta",Sales & GTM,2025-07-24T17:01:01-04:00,2025-07-24T17:01:01-04:00,0,2026-11-20,2026-12-16,2026-12-16,0
 okta,greenhouse,3240232,Staff Software Engineer - Identity and Threat Protection,Engineering,2026-05-07T17:37:58-04:00,2026-05-07T17:37:58-04:00,0,2026-11-20,2026-12-16,,0
 okta,greenhouse,3240241,Software Backend Architect,Engineering,2026-09-30T11:07:28-04:00,2026-09-30T11:07:28-04:00,0,2026-11-20,2026-12-16,,0
 okta,greenhouse,3245168,"Manager, Site Reliability Engineer",Engineering,2025-09-22T23:20:49-04:00,2025-09-22T23:20:49-04:00,0,2026-11-20,2026-12-16,,0
@@ -1449,7 +1472,7 @@ okta,greenhouse,3514978,Senior Developer Advocate (Auth0),Marketing & Comms,2026
 okta,greenhouse,3517117,"Staff FullStack Engineer, Secures AI ",Engineering,2026-08-17T15:47:45-04:00,2026-08-17T15:47:45-04:00,0,2026-11-20,2026-11-24,2026-11-25,0
 okta,greenhouse,3518632,"Manager, Engineering",Engineering,2026-08-14T04:51:20-04:00,2026-08-14T04:51:20-04:00,0,2026-11-20,2026-12-02,2026-12-03,0
 okta,greenhouse,3519504,Principal Software Engineer - PAM,Engineering,2026-08-20T01:22:15-04:00,2026-08-20T01:22:15-04:00,0,2026-11-20,2026-12-16,,0
-okta,greenhouse,3519909,Senior Product Analyst - Finance Technology,IT & Business Systems,2026-08-14T07:57:48-04:00,2026-08-14T07:57:48-04:00,0,2026-11-20,2026-12-16,,0
+okta,greenhouse,3519909,Senior Product Analyst - Finance Technology,IT & Business Systems,2026-08-14T07:57:48-04:00,2026-08-14T07:57:48-04:00,0,2026-11-20,2026-12-16,2026-12-16,0
 okta,greenhouse,3520315,Field Marketing Specialist,Marketing & Comms,2026-08-14T04:52:48-04:00,2026-08-14T04:52:48-04:00,0,2026-11-20,2026-11-24,2026-11-25,0
 okta,greenhouse,3521363,Senior Data Engineer,Data & Analytics,2026-09-12T05:32:56-04:00,2026-09-12T05:32:56-04:00,0,2026-11-20,2026-11-20,2026-11-21,0
 okta,greenhouse,3521539,"Senior Manager, GTM Compensation Strategy & Incentive Design",Operations & Support,2026-08-24T13:49:10-04:00,2026-08-24T13:49:10-04:00,0,2026-11-20,2026-11-25,2026-11-26,0
@@ -1467,7 +1490,7 @@ okta,greenhouse,3529237,Senior Commissions Manager ,Finance,2026-08-24T19:07:38-
 okta,greenhouse,3530395,"Staff Product Security Engineer, Reviews",Security & Trust,2026-09-17T16:22:48-04:00,2026-09-17T16:22:48-04:00,0,2026-11-20,2026-12-16,,0
 okta,greenhouse,3530763,Director Product Manager - Okta Identity Threat Detection and Response Products,"Product, Design & Programs",2026-08-26T13:01:32-04:00,2026-08-26T13:01:32-04:00,0,2026-11-20,2026-12-14,2026-12-15,0
 okta,greenhouse,3531501,"Staff Product Analyst (Workday Payroll, Absence & Time Tracking)",IT & Business Systems,2026-08-28T15:11:32-04:00,2026-08-28T15:11:32-04:00,0,2026-11-20,2026-12-14,2026-12-15,0
-okta,greenhouse,3531823,"Manager, Site Reliability Engineering (Auth0)",IT & Business Systems,2026-08-26T16:15:02-04:00,2026-08-26T16:15:02-04:00,0,2026-11-20,2026-12-16,,0
+okta,greenhouse,3531823,"Manager, Site Reliability Engineering (Auth0)",IT & Business Systems,2026-08-26T16:15:02-04:00,2026-08-26T16:15:02-04:00,0,2026-11-20,2026-12-16,2026-12-16,0
 okta,greenhouse,3532191,Staff Software Engineer,Engineering,2026-09-15T01:19:57-04:00,2026-09-15T01:19:57-04:00,0,2026-11-20,2026-12-16,,0
 okta,greenhouse,3532679,"Staff Product Marketing Manager, Okta Device Access",Marketing & Comms,2026-08-31T14:01:52-04:00,2026-08-31T14:01:52-04:00,0,2026-11-20,2026-12-16,,0
 okta,greenhouse,3535193,"Solutions Engineer, Okta",Sales & GTM,2026-09-01T03:49:43-04:00,2026-09-01T03:49:43-04:00,0,2026-11-20,2026-12-16,,0
@@ -1536,7 +1559,7 @@ okta,greenhouse,3566643,Staff Site Reliability Engineer,Engineering,2026-09-30T1
 okta,greenhouse,3566649,Senior Site Reliability Engineer,IT & Business Systems,2026-10-01T01:47:26-04:00,2026-10-01T01:47:26-04:00,0,2026-11-20,2026-12-16,,0
 okta,greenhouse,3566703,Staff Software Engineer,Engineering,2026-09-30T11:44:28-04:00,2026-09-30T11:44:28-04:00,0,2026-11-20,2026-12-10,2026-12-11,0
 okta,greenhouse,3566705,"Senior Software Engineer, OIG",Engineering,2026-09-30T11:30:23-04:00,2026-09-30T11:30:23-04:00,0,2026-11-20,2026-12-16,,0
-okta,greenhouse,3566716,Staff Software Engineer,Engineering,2026-09-30T11:48:18-04:00,2026-09-30T11:48:18-04:00,0,2026-11-20,2026-12-16,,0
+okta,greenhouse,3566716,Staff Software Engineer,Engineering,2026-09-30T11:48:18-04:00,2026-09-30T11:48:18-04:00,0,2026-11-20,2026-12-16,2026-12-16,0
 okta,greenhouse,3567008,"Senior Software Engineer, OIG",Engineering,2026-09-30T15:11:07-04:00,2026-09-30T15:11:07-04:00,0,2026-11-20,2026-12-16,,0
 okta,greenhouse,3567012,"Staff Software Engineer, OIG",Engineering,2026-09-30T15:10:57-04:00,2026-09-30T15:10:57-04:00,0,2026-11-20,2026-12-16,,0
 okta,greenhouse,3567014,Staff Software Engineer,Engineering,2026-09-30T15:25:24-04:00,2026-09-30T15:25:24-04:00,0,2026-11-20,2026-12-16,,0
@@ -1546,7 +1569,7 @@ okta,greenhouse,3568756,Staff Product Manager - Okta Identity Governance,"Produc
 okta,greenhouse,3568813,"Enterprise Account Executive, Auth0",Sales & GTM,2026-10-13T14:38:43-04:00,2026-10-13T14:38:43-04:00,0,2026-11-20,2026-12-10,2026-12-11,0
 okta,greenhouse,3568901,"Enterprise Account Executive, Mumbai",Sales & GTM,2026-10-02T05:50:39-04:00,2026-10-02T05:50:39-04:00,0,2026-11-20,2026-12-14,2026-12-15,0
 okta,greenhouse,3568914,"Enterprise Account Executive, Delhi",Sales & GTM,2026-10-02T05:50:24-04:00,2026-10-02T05:50:24-04:00,0,2026-11-20,2026-12-16,,0
-okta,greenhouse,3569318,"Senior Product Manager, Okta for AI Agents","Product, Design & Programs",2026-10-08T11:00:17-04:00,2026-10-08T11:00:17-04:00,0,2026-11-20,2026-12-16,,1
+okta,greenhouse,3569318,"Senior Product Manager, Okta for AI Agents","Product, Design & Programs",2026-10-08T11:00:17-04:00,2026-10-08T11:00:17-04:00,0,2026-11-20,2026-12-16,2026-12-16,1
 okta,greenhouse,3569541,Technical Writer ,Marketing & Comms,2026-10-26T16:52:36-04:00,2026-10-26T16:52:36-04:00,0,2026-11-20,2026-12-16,,0
 okta,greenhouse,3572561,"Senior Site Reliability Engineer (K8s, Terraform, Python)",IT & Business Systems,2026-10-06T06:06:54-04:00,2026-10-06T06:06:54-04:00,0,2026-11-20,2026-11-27,2026-11-28,0
 okta,greenhouse,3572843,"Senior Software Engineer, Security Engineering - Platform (Auth0)",Security & Trust,2026-10-05T14:13:12-04:00,2026-10-05T14:13:12-04:00,0,2026-11-20,2026-12-06,2026-12-08,0
@@ -1569,7 +1592,7 @@ okta,greenhouse,3577136,Digital Solutions Manager (Recruiting Tech & Learning Pl
 okta,greenhouse,3577240,"Staff Software Engineer, Security",Security & Trust,2026-10-09T13:59:52-04:00,2026-10-09T13:59:52-04:00,0,2026-11-20,2026-12-16,,0
 okta,greenhouse,3577800,Senior Site Reliability Engineer  - EPG,IT & Business Systems,2026-10-12T16:08:40-04:00,2026-10-12T16:08:40-04:00,0,2026-11-20,2026-12-16,,0
 okta,greenhouse,3577860,"Enterprise Account Executive, Auth0",Sales & GTM,2026-10-13T03:46:56-04:00,2026-10-13T03:46:56-04:00,0,2026-11-20,2026-12-16,,0
-okta,greenhouse,3581972,"Staff Product Security Engineer, Offensive Security",Security & Trust,2026-10-19T14:28:39-04:00,2026-10-19T14:28:39-04:00,0,2026-11-20,2026-12-16,,0
+okta,greenhouse,3581972,"Staff Product Security Engineer, Offensive Security",Security & Trust,2026-10-19T14:28:39-04:00,2026-10-19T14:28:39-04:00,0,2026-11-20,2026-12-16,2026-12-16,0
 okta,greenhouse,3582222,Senior SMB New Business Account Executive ,Sales & GTM,2026-10-14T13:30:48-04:00,2026-10-14T13:30:48-04:00,0,2026-11-20,2026-11-26,2026-11-27,0
 okta,greenhouse,3582297,"Staff Software Engineer, Applied AI",Engineering,2026-10-15T13:54:07-04:00,2026-10-15T13:54:07-04:00,0,2026-11-20,2026-12-16,,0
 okta,greenhouse,3582300,"Senior Software Engineer, Applied AI ",Engineering,2026-10-15T13:54:24-04:00,2026-10-15T13:54:24-04:00,0,2026-11-20,2026-12-08,2026-12-08,0
@@ -1615,7 +1638,7 @@ okta,greenhouse,3593584,Senior Product Designer - Enterprise Security,"Product, 
 okta,greenhouse,3593590,Employee Relations & Compliance Manager ,People,2026-10-21T17:07:58-04:00,2026-10-21T17:07:58-04:00,0,2026-11-20,2026-12-08,2026-12-08,0
 okta,greenhouse,3593987,"Manager, Customer Identity, Security Engineering",Security & Trust,2026-11-04T05:31:07-05:00,2026-11-04T05:31:07-05:00,0,2026-11-20,2026-12-03,2026-12-04,0
 okta,greenhouse,3594227,"Manager, Customer Identity, Security Engineering",Security & Trust,2026-11-02T03:56:31-05:00,2026-11-02T03:56:31-05:00,0,2026-11-20,2026-12-16,,0
-okta,greenhouse,3594273,"Solutions Engineer, Okta (Enterprise West)",Sales & GTM,2026-10-22T11:57:53-04:00,2026-10-22T11:57:53-04:00,0,2026-11-20,2026-12-16,,0
+okta,greenhouse,3594273,"Solutions Engineer, Okta (Enterprise West)",Sales & GTM,2026-10-22T11:57:53-04:00,2026-10-22T11:57:53-04:00,0,2026-11-20,2026-12-16,2026-12-16,0
 okta,greenhouse,3594895,"Staff FullStack Engineer, Secures AI ",Engineering,2026-10-29T15:09:51-04:00,2026-10-29T15:09:51-04:00,0,2026-11-20,2026-12-16,,0
 okta,greenhouse,3595825,Customer Success Manager,Sales & GTM,2026-10-29T05:12:44-04:00,2026-10-29T05:12:44-04:00,0,2026-11-20,2026-12-16,,0
 okta,greenhouse,3595904,Senior Software Engineer - Full Stack,Engineering,2026-10-30T01:33:42-04:00,2026-10-30T01:33:42-04:00,0,2026-11-20,2026-12-16,,0
@@ -1631,7 +1654,7 @@ okta,greenhouse,3599205,Staff Product Designer - UI Platform,"Product, Design & 
 okta,greenhouse,3600124,"Technical Platform Administrator, Enablement Systems",Sales & GTM,2026-10-27T17:11:35-04:00,2026-10-27T17:11:35-04:00,0,2026-11-20,2026-11-22,2026-11-24,0
 okta,greenhouse,3600505,"Senior Software Engineer, Platform Scalability ( Toronto) ",Engineering,2026-10-28T11:14:00-04:00,2026-10-28T11:14:00-04:00,0,2026-11-20,2026-12-16,,0
 okta,greenhouse,3601217,"Strategic Account Executive, Auth0",Sales & GTM,2026-11-13T13:34:14-05:00,2026-11-13T13:34:14-05:00,0,2026-11-20,2026-12-16,,0
-okta,greenhouse,3601269,People Partner Specialist ,People,2026-10-28T14:42:34-04:00,2026-10-28T14:42:34-04:00,0,2026-11-20,2026-11-29,2026-12-01,0
+okta,greenhouse,3601269,People Partner Specialist ,People,2026-10-28T14:42:34-04:00,2026-10-28T14:42:34-04:00,0,2026-11-20,2026-12-16,,1
 okta,greenhouse,3601719,Staff Client Platform Engineer ,IT & Business Systems,2026-10-29T16:35:35-04:00,2026-10-29T16:35:35-04:00,0,2026-11-20,2026-12-16,,0
 okta,greenhouse,3601720,"Principal Product Manager, Enterprise AI",IT & Business Systems,2026-10-30T15:04:37-04:00,2026-10-30T15:04:37-04:00,0,2026-11-20,2026-12-10,2026-12-11,0
 okta,greenhouse,3601752,Security Architect - U.S. Public Sector,Security & Trust,2026-10-30T14:52:48-04:00,2026-10-30T14:52:48-04:00,0,2026-11-20,2026-12-02,2026-12-03,0
@@ -1706,7 +1729,7 @@ okta,greenhouse,3624578,"Staff Fullstack Engineer, Okta Secures AI",Engineering,
 okta,greenhouse,3625618,Senior SMB New Business Account Executive (West),Sales & GTM,2026-11-19T08:48:30-05:00,2026-11-19T08:48:30-05:00,0,2026-11-20,2026-12-16,,0
 okta,greenhouse,3625652,Senior SMB New Business Account Executive (East/Central),Sales & GTM,2026-11-18T22:42:50-05:00,2026-11-18T22:42:50-05:00,0,2026-11-20,2026-12-16,,0
 okta,greenhouse,3626368,"Manager, Enterprise Influencer Relations",Marketing & Comms,2026-11-19T16:27:22-05:00,2026-11-19T16:27:22-05:00,0,2026-11-20,2026-12-16,,0
-okta,greenhouse,3626513,Staff Site Reliability Engineer,Engineering,2026-11-19T21:51:36-05:00,2026-11-19T21:51:36-05:00,0,2026-11-20,2026-12-16,,0
+okta,greenhouse,3626513,Staff Site Reliability Engineer,Engineering,2026-11-19T21:51:36-05:00,2026-11-19T21:51:36-05:00,0,2026-11-20,2026-12-16,2026-12-16,0
 okta,greenhouse,3626749,Senior Software Engineer,Engineering,2026-11-20T15:27:04-05:00,2026-11-20T15:27:04-05:00,0,2026-11-20,2026-12-16,,0
 okta,greenhouse,3626802,"Senior Software Engineer, Acquisitions and Activation (Auth0)",Engineering,2026-11-20T14:19:18-05:00,2026-11-20T14:19:18-05:00,0,2026-11-20,2026-12-16,,0
 okta,greenhouse,3626804,Staff Software Engineer in Test - Okta Secures AI Team,Engineering,2026-11-20T14:34:56-05:00,2026-11-20T14:34:56-05:00,0,2026-11-20,2026-12-08,2026-12-08,0
@@ -1834,6 +1857,7 @@ okta,greenhouse,3678713,AI Operations Manager ,Operations & Support,2026-12-14T2
 okta,greenhouse,3678774,Principal Blueprint Activation Engineer,Engineering,2026-12-14T20:35:43-05:00,2026-12-14T20:35:43-05:00,0,2026-12-15,2026-12-16,,0
 okta,greenhouse,3162729,"Senior Solutions Engineer, Okta ",Sales & GTM,2025-06-03T19:16:51-04:00,2025-06-03T19:16:51-04:00,0,2026-12-16,2026-12-16,,0
 okta,greenhouse,3478117,Staff Software Engineer - Infra & Database,Engineering,2026-12-16T00:56:54-05:00,2026-12-16T00:56:54-05:00,0,2026-12-16,2026-12-16,,0
+okta,greenhouse,3611004,"Global People Operations, Compliance & Mobility Specialist",People,2026-12-16T05:50:02-05:00,2026-12-16T05:50:02-05:00,0,2026-12-16,2026-12-16,,0
 okta,greenhouse,3612859,"Sr. Site Reliability Engineer, Kubernetes",Engineering,2026-12-15T16:54:58-05:00,2026-12-15T16:54:58-05:00,0,2026-12-16,2026-12-16,,0
 okta,greenhouse,3670040,"Senior Product Designer, AI",IT & Business Systems,2026-12-15T09:23:34-05:00,2026-12-15T09:23:34-05:00,0,2026-12-16,2026-12-16,,0
 okta,greenhouse,3670853,Senior Site Reliability Engineer,IT & Business Systems,2026-12-15T15:51:56-05:00,2026-12-15T15:51:56-05:00,0,2026-12-16,2026-12-16,,0
@@ -1841,9 +1865,11 @@ okta,greenhouse,3678639,Senior Site Reliability Engineer (Auth0),IT & Business S
 okta,greenhouse,3678711,Regional Alliances Manager,Sales & GTM,2026-12-16T00:32:35-05:00,2026-12-16T00:32:35-05:00,0,2026-12-16,2026-12-16,,0
 okta,greenhouse,3678847,Deal Operations Support,"Legal, Policy & Compliance",2026-12-16T01:01:46-05:00,2026-12-16T01:01:46-05:00,0,2026-12-16,2026-12-16,,0
 okta,greenhouse,3679245,Staff Software Engineer - Windows,Engineering,2026-12-15T22:49:41-05:00,2026-12-15T22:49:41-05:00,0,2026-12-16,2026-12-16,,0
+okta,greenhouse,3679278,Senior Software Engineer,Engineering,2026-12-16T08:35:09-05:00,2026-12-16T08:35:09-05:00,0,2026-12-16,2026-12-16,,0
 okta,greenhouse,3679282,Staff Software Engineer,Engineering,2026-12-15T16:23:46-05:00,2026-12-15T16:23:46-05:00,0,2026-12-16,2026-12-16,,0
 okta,greenhouse,3679371,"Category Manager, Marketing",Finance,2026-12-15T13:11:40-05:00,2026-12-15T13:11:40-05:00,0,2026-12-16,2026-12-16,,0
 okta,greenhouse,3679424,Strategic Account Executive,Sales & GTM,2026-12-16T00:42:59-05:00,2026-12-16T00:42:59-05:00,0,2026-12-16,2026-12-16,,0
+okta,greenhouse,3681010,Strategic Account Executive,Sales & GTM,2026-12-16T15:58:56-05:00,2026-12-16T15:58:56-05:00,0,2026-12-16,2026-12-16,,0
 openai,ashby,00207abc-49b7-465c-a219-f7c1140f8047,Forward Deployed Software Engineer - SF,Engineering,2025-11-15T01:25:39.198+00:00,2025-11-15T01:25:39.198+00:00,0,2026-11-20,2026-12-16,,0
 openai,ashby,01091aed-427d-4e10-8cdb-fb500cf55bb9,"Applied AI Engineer, Enterprise",Sales & GTM,2026-07-08T23:07:51.379+00:00,2026-07-08T23:07:51.379+00:00,0,2026-11-20,2026-12-16,,0
 openai,ashby,019170f9-ae56-49fc-8450-f505d39180bb,"Manager, Data Engineering, Trust & Safety",Operations & Support,2026-11-20T19:47:11.226+00:00,2026-11-20T19:47:11.226+00:00,0,2026-11-20,2026-12-01,2026-12-02,0
@@ -2010,7 +2036,7 @@ openai,ashby,2cba0d45-7a4f-4f38-ac73-3f8633bf0349,"Software Engineer, Developer 
 openai,ashby,2ccf7ce8-7440-4c1c-a652-589c0e53b0bf,"Partner Director, KPMG Global",Sales & GTM,2026-11-10T17:10:53.062+00:00,2026-11-10T17:10:53.062+00:00,0,2026-11-20,2026-12-16,,0
 openai,ashby,2d1901e0-e5ad-4c2e-88f8-dd9d21257f62,"Data Engineering Manager, IO/Devices",Operations & Support,2026-11-16T18:44:15.687+00:00,2026-11-16T18:44:15.687+00:00,0,2026-11-20,2026-12-11,2026-12-12,0
 openai,ashby,2d286e1b-1d57-4ef9-a121-4e781c5b3896,Certification Assessment Specialist,Sales & GTM,2026-11-19T21:27:54.268+00:00,2026-11-19T21:27:54.268+00:00,0,2026-11-20,2026-12-16,,0
-openai,ashby,2d54a2c3-3fc5-4492-bfe3-724357977379,Contractor Special Security Officer (CSSO) / Local Facility Security Officer (FSO),Security & Trust,2026-12-09T13:51:36.639+00:00,2026-09-04T23:10:39.416+00:00,1,2026-11-20,2026-12-16,,1
+openai,ashby,2d54a2c3-3fc5-4492-bfe3-724357977379,Contractor Special Security Officer (CSSO) / Local Facility Security Officer (FSO),Security & Trust,2026-12-09T13:51:36.639+00:00,2026-09-04T23:10:39.416+00:00,1,2026-11-20,2026-12-16,2026-12-16,1
 openai,ashby,2d7f1028-ce9b-49c7-acc8-782714ca1cf4,"Full Stack Software Engineer, Agent Enablement",Engineering,2026-06-17T22:34:56.814+00:00,2026-06-17T22:34:56.814+00:00,0,2026-11-20,2026-12-16,,0
 openai,ashby,2df14230-1cb5-4727-a34e-f480303e4212,"Manufacturing Quality Engineer, Data Center Equipment",Engineering,2026-10-30T22:23:31.989+00:00,2026-10-30T22:23:31.989+00:00,0,2026-11-20,2026-12-16,,0
 openai,ashby,2ee19240-419a-479a-a00e-72436ae2b27a,"Product Designer, Consumer Verticals","Product, Design & Programs",2026-10-01T20:32:19.031+00:00,2026-10-01T20:32:19.031+00:00,0,2026-11-20,2026-12-15,2026-12-16,0
@@ -2090,7 +2116,7 @@ openai,ashby,48993416-b5f5-4c3f-b7c8-b8ca7c2395e0,"AI Support Engineer, Governme
 openai,ashby,48bd347f-c799-48ac-aa5b-1b0dfbff90f7,"Counsel, AI Safety & Cyber Incident Response","Legal, Policy & Compliance",2026-11-03T23:25:16.858+00:00,2026-11-03T23:25:16.858+00:00,0,2026-11-20,2026-12-16,,0
 openai,ashby,4923fd3e-acf2-4551-91ad-5a92ca81455b,"Software Engineer, Healthcare",Engineering,2026-09-15T04:42:58.212+00:00,2026-09-15T04:42:58.212+00:00,0,2026-11-20,2026-12-16,,0
 openai,ashby,49ae54dc-3d33-4107-8112-63fac1ee86ca,IT Support Specialist,IT & Business Systems,2025-06-26T14:32:00.452+00:00,2025-06-26T14:32:00.452+00:00,0,2026-11-20,2026-11-22,2026-11-24,0
-openai,ashby,4a4a2604-b4b3-4944-a2a2-4ec4c5261d7d,"Technical Program Manager, Infrastructure Systems & Tooling",Engineering,2026-09-04T19:12:38.859+00:00,2026-09-04T19:12:38.859+00:00,0,2026-11-20,2026-12-16,,0
+openai,ashby,4a4a2604-b4b3-4944-a2a2-4ec4c5261d7d,"Technical Program Manager, Infrastructure Systems & Tooling",Engineering,2026-09-04T19:12:38.859+00:00,2026-09-04T19:12:38.859+00:00,0,2026-11-20,2026-12-16,2026-12-16,0
 openai,ashby,4aa1dcbf-166a-4538-ae4e-08cf39c7ff23,Head of Employee Tech & Experience (ETX),IT & Business Systems,2026-09-22T22:17:53.988+00:00,2026-09-22T22:17:53.988+00:00,0,2026-11-20,2026-12-16,,0
 openai,ashby,4acc3515-887f-4bc9-8c2a-00f36ae480c3,Research Engineer/Research Scientist-Post Training,Research & ML,2026-06-25T00:25:42.611+00:00,2026-06-25T00:25:42.611+00:00,0,2026-11-20,2026-12-16,,0
 openai,ashby,4bcc25ef-cf03-47db-896c-0fd9122afab1,"Research Program Manager, Safety Measurement ",Research & ML,2026-10-30T00:00:05.054+00:00,2026-10-30T00:00:05.054+00:00,0,2026-11-20,2026-12-16,,0
@@ -2110,7 +2136,7 @@ openai,ashby,4f0d64b8-bfa7-4c30-9972-a10d74b49075,"Software Engineer, Life Scien
 openai,ashby,4f2d9849-ad00-48d5-a22f-0cb943723999,EDA Cloud & Developer Infrastructure Engineer,Engineering,2026-11-03T02:37:14.184+00:00,2026-11-03T02:37:14.184+00:00,0,2026-11-20,2026-12-16,,0
 openai,ashby,4f6be73e-9a1d-4ec6-8b0e-b2af0b4becfb,Performance Modeling Engineer ~2,Engineering,2026-04-20T19:33:18.325+00:00,2026-04-20T19:33:18.325+00:00,0,2026-11-20,2026-12-08,2026-12-08,0
 openai,ashby,50053f7b-c154-45af-b497-3298c826a15f,"Account Director, AI Natives & Startups | New Business",Sales & GTM,2026-11-02T19:30:27.064+00:00,2026-11-02T19:30:27.064+00:00,0,2026-11-20,2026-12-16,,0
-openai,ashby,500c16b5-26ca-46be-9280-abbfff3b5c2b,"Trusted Access Lead, Critical Harm Operations",Operations & Support,2026-10-29T17:38:25.837+00:00,2026-10-29T17:38:25.837+00:00,0,2026-11-20,2026-12-16,,0
+openai,ashby,500c16b5-26ca-46be-9280-abbfff3b5c2b,"Trusted Access Lead, Critical Harm Operations",Operations & Support,2026-10-29T17:38:25.837+00:00,2026-10-29T17:38:25.837+00:00,0,2026-11-20,2026-12-16,2026-12-16,0
 openai,ashby,502fcf97-75b2-4e54-9957-a29cee8eb1ca,"Applied AI Engineer, Startups (Mandarin-speaking)",Sales & GTM,2026-10-19T04:30:59.906+00:00,2026-10-19T04:30:59.906+00:00,0,2026-11-20,2026-12-16,,0
 openai,ashby,503e4d0c-b4cb-44f2-83b1-02ff7af0870a,"Sales Manager, Global Ads Solutions - Technology",Sales & GTM,2026-11-17T01:42:20.061+00:00,2026-11-17T01:42:20.061+00:00,0,2026-11-20,2026-12-16,,0
 openai,ashby,50d89082-42a3-42ca-93f5-2110b87a3be6,"Incident Commander, Detection & Response - APAC",Security & Trust,2026-10-28T22:13:03.928+00:00,2026-10-28T22:13:03.928+00:00,0,2026-11-20,2026-12-11,2026-12-12,0
@@ -2181,7 +2207,7 @@ openai,ashby,5f6685ad-2fba-4e60-8982-fa142b33e194,"Frontend Software Engineer, C
 openai,ashby,60089c12-762c-4369-9a7c-94f8959343a3,"Cyber Operations Lead, Critical Harm Operations",Operations & Support,2026-08-31T21:23:44.634+00:00,2026-08-31T21:23:44.634+00:00,0,2026-11-20,2026-12-16,,0
 openai,ashby,60573bf4-13ad-4933-aba7-729f428e9f69,"Control Systems Software Engineer, Robotics",Research & ML,2026-09-08T22:02:49.677+00:00,2026-09-08T22:02:49.677+00:00,0,2026-11-20,2026-12-16,,0
 openai,ashby,60f8bcbc-3ca5-42f4-a73b-e864a6340a16,"Full Stack Software Engineer, DotCom",Marketing & Comms,2026-11-17T23:57:20.997+00:00,2026-11-17T23:57:20.997+00:00,0,2026-11-20,2026-12-16,,0
-openai,ashby,616ef2ce-3790-432d-9a6d-32abb2f52ff9,Platform Operations Program Manager,Operations & Support,2026-10-15T18:20:11.961+00:00,2026-10-15T18:20:11.961+00:00,0,2026-11-20,2026-12-16,,0
+openai,ashby,616ef2ce-3790-432d-9a6d-32abb2f52ff9,Platform Operations Program Manager,Operations & Support,2026-10-15T18:20:11.961+00:00,2026-10-15T18:20:11.961+00:00,0,2026-11-20,2026-12-16,2026-12-16,0
 openai,ashby,6202038a-323b-43ce-ae10-534acba4145c,"Android Engineer, Applied Foundations ",Engineering,2026-01-20T21:18:26.922+00:00,2026-01-20T21:18:26.922+00:00,0,2026-11-20,2026-12-16,,0
 openai,ashby,621bb104-9daa-4c9e-949a-03d5730334e8,"Software Engineer, ChatGPT Infrastructure",Engineering,2026-07-28T19:48:03.864+00:00,2026-07-28T19:48:03.864+00:00,0,2026-11-20,2026-12-16,,0
 openai,ashby,6224a72e-16cc-49c2-8b8c-b87b001e6c61,Global Candidate Experience Manager,People,2026-10-19T18:39:13.559+00:00,2026-10-19T18:39:13.559+00:00,0,2026-11-20,2026-12-16,,0
@@ -2585,7 +2611,7 @@ openai,ashby,d8b894e3-c399-4303-a708-3cef8ff5c1a2,"Forward Deployed Engineer (FD
 openai,ashby,d9696b77-5b11-49c5-8d0b-b1826bb6115c,Account Associate - Singapore ,Sales & GTM,2026-05-13T02:54:33.438+00:00,2026-05-13T02:54:33.438+00:00,0,2026-11-20,2026-12-16,,0
 openai,ashby,d97380fa-d935-43ec-ad4f-6a7f810b21f2,Hardware Systems Planning Lead (1P),Engineering,2026-09-04T21:06:57.801+00:00,2026-09-04T21:06:57.801+00:00,0,2026-11-20,2026-11-20,2026-11-21,0
 openai,ashby,d990222d-ecf1-417f-a248-6e962b5a18e0,User Safety & Risk Operations Analyst - Global Response (Weekend Shift),Operations & Support,2026-08-03T16:44:13.642+00:00,2026-08-03T16:44:13.642+00:00,0,2026-11-20,2026-12-16,,0
-openai,ashby,d9b730a4-ee24-4d18-bb46-d8111591c6d2,"Engineering Manager, ChatGPT Space",Operations & Support,2026-10-01T15:49:39.075+00:00,2026-10-01T15:49:39.075+00:00,0,2026-11-20,2026-12-16,,0
+openai,ashby,d9b730a4-ee24-4d18-bb46-d8111591c6d2,"Engineering Manager, ChatGPT Space",Operations & Support,2026-10-01T15:49:39.075+00:00,2026-10-01T15:49:39.075+00:00,0,2026-11-20,2026-12-16,2026-12-16,0
 openai,ashby,daabc150-f22c-421e-b30d-1a50fb4cede3,"Operations Analyst, User Safety & Risk Operations",Operations & Support,2026-08-17T19:48:01.309+00:00,2026-08-17T19:48:01.309+00:00,0,2026-11-20,2026-12-16,,0
 openai,ashby,db40bc4f-c7fb-47d5-a7cc-918fb8b1f815,Head of Enterprise Risk Management,Finance,2026-10-23T05:31:38.783+00:00,2026-10-23T05:31:38.783+00:00,0,2026-11-20,2026-11-22,2026-11-24,0
 openai,ashby,db5a708d-1d7a-4aa3-8dd3-0d0423b6b69f,"Forward Deployed Software Engineer, Gov",Sales & GTM,2025-09-03T22:38:06.592+00:00,2025-09-03T22:38:06.592+00:00,0,2026-11-20,2026-12-16,,0
@@ -2618,7 +2644,7 @@ openai,ashby,e42305bf-2266-4dff-82ad-42be7ddac495,"Software Engineer, Plugin Eco
 openai,ashby,e44bfa94-0b82-4d0c-b224-02155b76eea9,"Software Engineer, Infrastructure - Analytics Platform",Engineering,2026-04-11T00:55:07.116+00:00,2026-04-11T00:55:07.116+00:00,0,2026-11-20,2026-12-16,,0
 openai,ashby,e45913b7-b84d-49d3-a0b6-c19b55185272,"Manager, Applied AI Architects - Digital Natives",Sales & GTM,2026-09-01T08:08:01.526+00:00,2026-09-01T08:08:01.526+00:00,0,2026-11-20,2026-12-16,,0
 openai,ashby,e47f0627-6aef-49b0-beea-f46cb6cc07ad,"Deployment Lead (DL), FDE - Seoul",Engineering,2026-11-17T23:49:15.501+00:00,2026-11-17T23:49:15.501+00:00,0,2026-11-20,2026-12-16,,0
-openai,ashby,e49133e6-4030-4295-b393-1725aa410344,"Technical Program Manager, Research Compute Services","Product, Design & Programs",2026-11-05T02:20:19.189+00:00,2026-11-05T02:20:19.189+00:00,0,2026-11-20,2026-12-16,,0
+openai,ashby,e49133e6-4030-4295-b393-1725aa410344,"Technical Program Manager, Research Compute Services","Product, Design & Programs",2026-11-05T02:20:19.189+00:00,2026-11-05T02:20:19.189+00:00,0,2026-11-20,2026-12-16,2026-12-16,0
 openai,ashby,e4ef18a1-f2f7-4920-a53c-aeadd184d124,"ASIC Firmware Engineer, Modeling",Engineering,2026-02-03T16:41:31.977+00:00,2026-02-03T16:41:31.977+00:00,0,2026-11-20,2026-12-16,,0
 openai,ashby,e586578c-2489-4214-92c4-d9639339fe59,"Account Director, Mid-Market Enterprise",Sales & GTM,2026-11-20T20:46:18.939+00:00,2026-11-20T20:46:18.939+00:00,0,2026-11-20,2026-12-16,,0
 openai,ashby,e6050096-9dcc-4054-8f3c-02af8b5bcbeb,"Account Director, Public Sector - Tokyo",Sales & GTM,2026-06-17T02:58:23.614+00:00,2026-06-17T02:58:23.614+00:00,0,2026-11-20,2026-12-16,,0
@@ -2699,7 +2725,7 @@ openai,ashby,fb8d253c-b0e9-48c3-870e-2c8e2d655a0d,Owner-Furnished Equipment (OFE
 openai,ashby,fbb68247-eb54-4ad1-94b4-26e0dc24fd23,"Account Director, Digital Native Enterprise",Sales & GTM,2026-09-03T00:24:06.409+00:00,2026-09-03T00:24:06.409+00:00,0,2026-11-20,2026-12-16,,0
 openai,ashby,fc5bbc77-a30c-4e7a-9acc-8a2e748545b4,Data Engineer,Engineering,2023-09-26T22:34:48.884+00:00,2023-09-26T22:34:48.884+00:00,0,2026-11-20,2026-12-16,,0
 openai,ashby,fcb0ed1a-9329-4e8f-8aab-92bb626d8141,"Founding Full Stack Software Engineer, Legal",Engineering,2026-06-29T00:06:01.652+00:00,2026-06-29T00:06:01.652+00:00,0,2026-11-20,2026-12-16,,0
-openai,ashby,fcfc366b-354d-4604-9fc3-ede92e531a61,"Partner Director, EY North America",Sales & GTM,2026-11-12T23:16:36.183+00:00,2026-11-12T23:16:36.183+00:00,0,2026-11-20,2026-12-16,,0
+openai,ashby,fcfc366b-354d-4604-9fc3-ede92e531a61,"Partner Director, EY North America",Sales & GTM,2026-11-12T23:16:36.183+00:00,2026-11-12T23:16:36.183+00:00,0,2026-11-20,2026-12-16,2026-12-16,0
 openai,ashby,fd14915c-7d0f-4ede-a88a-31093211a656,"Customer Success Manager, Ads Solutions",Sales & GTM,2026-11-13T09:55:58.182+00:00,2026-11-13T09:55:58.182+00:00,0,2026-11-20,2026-12-14,2026-12-15,0
 openai,ashby,fd5522f1-8e39-4d60-8b8a-34fae61104cb,"Federal Account Director, Intelligence Community",Sales & GTM,2026-11-12T19:44:55.223+00:00,2026-11-12T19:44:55.223+00:00,0,2026-11-20,2026-12-16,,0
 openai,ashby,fecac6f9-2b94-454e-95ef-80d9b7abeb5a,"Account Director, Large Enterprise",Sales & GTM,2026-10-06T07:14:22.426+00:00,2026-10-06T07:14:22.426+00:00,0,2026-11-20,2026-12-16,,0
@@ -2773,7 +2799,7 @@ openai,ashby,5f1b5dc5-8b89-4df0-8b34-e381ea976a68,Investor Ecosystem Marketer,Ma
 openai,ashby,691b5603-a76c-4c74-8abc-9a02aeb7707e,Violence Risk & Prevention Specialist,"Legal, Policy & Compliance",2026-12-01T01:04:29.314+00:00,2026-12-01T01:04:29.314+00:00,0,2026-12-01,2026-12-16,,0
 openai,ashby,6acf26c2-3d22-42a4-8e32-f39a958673d7,"Client Partner, Ads Solutions - Japan",Sales & GTM,2026-11-30T21:29:54.943+00:00,2026-11-30T21:29:54.943+00:00,0,2026-12-01,2026-12-11,2026-12-12,0
 openai,ashby,6e09394f-9915-43e2-a67a-bc4060aa0178,"Structured Finance, Sr Manager",Finance,2026-11-30T17:43:10.966+00:00,2026-11-30T17:43:10.966+00:00,0,2026-12-01,2026-12-16,,0
-openai,ashby,6febb1f2-99dc-4721-9905-2070bad33c09,"Regional Sales Manager, Scaled Ads Solutions",Sales & GTM,2026-11-30T15:26:04.000+00:00,2026-11-30T15:26:04.000+00:00,0,2026-12-01,2026-12-14,2026-12-15,0
+openai,ashby,6febb1f2-99dc-4721-9905-2070bad33c09,"Regional Sales Manager, Scaled Ads Solutions",Sales & GTM,2026-12-16T16:54:53.389+00:00,2026-11-30T15:26:04.000+00:00,1,2026-12-01,2026-12-16,,1
 openai,ashby,7d169d76-5f29-422c-824f-892ffbab15b9,Value Engineer,Sales & GTM,2026-11-30T15:55:46.630+00:00,2026-11-30T15:55:46.630+00:00,0,2026-12-01,2026-12-16,,0
 openai,ashby,99d92063-fe22-45ba-a5a1-1cca05b9ab88,"Researcher, Safety Training Evals",Research & ML,2026-12-01T00:11:42.354+00:00,2026-12-01T00:11:42.354+00:00,0,2026-12-01,2026-12-16,,0
 openai,ashby,9fcaf9a3-0a2b-4b3a-aa67-bf0761e59479,"Software Engineer, Businesses on ChatGPT",Engineering,2026-11-30T17:59:02.376+00:00,2026-11-30T17:59:02.376+00:00,0,2026-12-01,2026-12-16,,0
@@ -2833,7 +2859,7 @@ openai,ashby,a89e4102-f422-4388-99b7-fcb04e5faa14,"Ecosystem Startups, Account D
 openai,ashby,ab2b7921-1b08-432b-a04b-f6cdc03803ad,"Value Engineering Lead, West",Sales & GTM,2026-12-03T18:28:12.484+00:00,2026-12-03T18:28:12.484+00:00,0,2026-12-04,2026-12-16,,0
 openai,ashby,b65bed61-32f9-470a-a857-51efc4c2cf40,"Lead, Cash Planning & Strategic Operations",Finance,2026-12-04T19:51:07.882+00:00,2026-12-04T19:51:07.882+00:00,0,2026-12-04,2026-12-16,,0
 openai,ashby,bb214940-46ad-4441-9d8d-d8df894a6c49,Creative Strategy and Operations Manager,Marketing & Comms,2026-12-03T21:24:34.694+00:00,2026-12-03T21:24:34.694+00:00,0,2026-12-04,2026-12-06,2026-12-08,0
-openai,ashby,bf1a20b9-f034-4c48-ae0b-f27139654ce0,"Executive Sourcer, G&A",People,2026-12-04T00:11:43.410+00:00,2026-12-04T00:11:43.410+00:00,0,2026-12-04,2026-12-16,,0
+openai,ashby,bf1a20b9-f034-4c48-ae0b-f27139654ce0,Executive Business Sourcer,People,2026-12-04T00:11:43.410+00:00,2026-12-04T00:11:43.410+00:00,0,2026-12-04,2026-12-16,,0
 openai,ashby,c4052d28-33e9-48d1-88f7-cb9c545b6f7a,"Quantitative Intelligence Analyst, Violent Activities",Security & Trust,2026-12-03T18:11:44.449+00:00,2026-12-03T18:11:44.449+00:00,0,2026-12-04,2026-12-16,,0
 openai,ashby,d624c7f1-5ad7-4e3b-941e-f9a4f81fb695,"Quantitative Intelligence Analyst, Child Safety",Security & Trust,2026-12-03T18:15:44.737+00:00,2026-12-03T18:15:44.737+00:00,0,2026-12-04,2026-12-16,,0
 openai,ashby,d6870f09-938d-4fc8-bdbe-7f557b3c659c,"Product Manager, ChatGPT Sites",Engineering,2026-12-04T21:02:12.834+00:00,2026-12-04T21:02:12.834+00:00,0,2026-12-04,2026-12-16,,0
@@ -2861,9 +2887,9 @@ openai,ashby,95e2b31d-8b07-4b66-8e17-8204743447f2,"GTM Strategy & Operations, Te
 openai,ashby,a10e9a97-90e5-4dc0-8c0e-17e1cfbeb6f9,"Geotechnical Engineer, Data Center Development",Engineering,2026-12-07T15:03:09.292+00:00,2026-12-07T15:03:09.292+00:00,0,2026-12-08,2026-12-14,2026-12-15,0
 openai,ashby,a19c76b4-f4ed-424b-afb0-c711ed7d9e2d,"Head of Community, EMEA",Marketing & Comms,2026-12-08T11:33:09.287+00:00,2026-12-08T11:33:09.287+00:00,0,2026-12-08,2026-12-16,,0
 openai,ashby,a49e0044-d261-4286-a789-17ca09b3efab,Partner Director ,Sales & GTM,2026-12-07T06:45:57.190+00:00,2026-12-07T06:45:57.190+00:00,0,2026-12-08,2026-12-16,,0
-openai,ashby,c3c752e9-e996-40b0-b0d3-be58aa209d26,"2026 Data Center OpenHouse, Eastland, Texas",Engineering,2026-12-08T15:36:43.816+00:00,2026-12-08T15:36:43.816+00:00,0,2026-12-08,2026-12-16,,0
+openai,ashby,c3c752e9-e996-40b0-b0d3-be58aa209d26,"2026 Data Center OpenHouse, Eastland, Texas",Engineering,2026-12-08T15:36:43.816+00:00,2026-12-08T15:36:43.816+00:00,0,2026-12-08,2026-12-16,2026-12-16,0
 openai,ashby,c551e10f-08b1-4f49-9a7b-cf45f14488ca,Senior Employment Investigations Partner,People,2026-12-08T14:51:51.225+00:00,2026-12-08T14:51:51.225+00:00,0,2026-12-08,2026-12-16,,0
-openai,ashby,c97a63f4-bfa3-4e7d-801e-036fa82e3c9a,"Manager, Technical Revenue Enablement(B2B Enterprise)",Finance,2026-12-08T18:49:33.674+00:00,2026-12-08T18:49:33.674+00:00,0,2026-12-08,2026-12-16,,0
+openai,ashby,c97a63f4-bfa3-4e7d-801e-036fa82e3c9a,"Manager, Technical Revenue Enablement(B2B Enterprise)",Finance,2026-12-08T18:49:33.674+00:00,2026-12-08T18:49:33.674+00:00,0,2026-12-08,2026-12-16,2026-12-16,0
 openai,ashby,dba4155b-700d-43da-b838-57e7d551f8c0,GTM Strategy & Operations – Specialist Ops Manager,Sales & GTM,2026-12-08T00:23:57.855+00:00,2026-12-08T00:23:57.855+00:00,0,2026-12-08,2026-12-16,,0
 openai,ashby,e4b8cbbd-0ae9-468c-9bb2-7c3cb7edd0ee,"EMEA Product Marketing Manager, ChatGPT",Marketing & Comms,2026-12-07T10:31:48.097+00:00,2026-12-07T10:31:48.097+00:00,0,2026-12-08,2026-12-14,2026-12-15,0
 openai,ashby,fab04f0a-42b2-4a96-9f03-db4819b5acd7,Deployment Lead - UAE,Engineering,2026-12-07T23:30:37.664+00:00,2026-12-07T23:30:37.664+00:00,0,2026-12-08,2026-12-16,,0
@@ -2945,13 +2971,27 @@ openai,ashby,e0064896-6918-4b6c-8e85-13f13fecbde8,"Forward Deployed Engineer (FD
 openai,ashby,e9551d67-d247-483f-8e5b-1d6002ce9f3a,"Data Engineer, Capacity Analysis & Tooling",Engineering,2026-12-15T02:09:26.891+00:00,2026-12-15T02:09:26.891+00:00,0,2026-12-15,2026-12-16,,0
 openai,ashby,ede45956-201e-4f46-b149-9952753cae25,"Manager, Applied AI Architects",Sales & GTM,2026-12-15T07:10:37.730+00:00,2026-12-15T07:10:37.730+00:00,0,2026-12-15,2026-12-16,,0
 openai,ashby,022e1807-d356-43ec-9a8e-5d569cd74ae7,"Research Program Manager, Research Security",Research & ML,2026-12-15T22:29:06.413+00:00,2026-12-15T22:29:06.413+00:00,0,2026-12-16,2026-12-16,,0
+openai,ashby,1e45143e-df24-470c-b3e7-68b7da5330b0,"Technical Program Manager, Hardware NPI Lab Operations & Support",Engineering,2026-12-16T12:03:14.693+00:00,2026-12-16T12:03:14.693+00:00,0,2026-12-16,2026-12-16,,0
 openai,ashby,21e96eef-7e01-4e5a-a463-8717f353034c,GTM Pricing Lead,Finance,2026-12-15T20:13:25.979+00:00,2026-12-15T20:13:25.979+00:00,0,2026-12-16,2026-12-16,,0
+openai,ashby,2283bb05-5ed7-439f-88c9-4e0888bb8c71,"Head of Korea Policy, Global Affairs","Legal, Policy & Compliance",2026-12-16T09:49:31.703+00:00,2026-12-16T09:49:31.703+00:00,0,2026-12-16,2026-12-16,,0
 openai,ashby,3387b210-e788-4d36-b284-be9fa26b3080,"Manager, Cyber - Applied AI Architect EMEA ",Sales & GTM,2026-12-15T21:38:21.612+00:00,2026-12-15T21:38:21.612+00:00,0,2026-12-16,2026-12-16,,0
-openai,ashby,4b6bc170-0cb5-4868-8f2f-7ad4e0be9cd2,"Account Director, Large Enterprise (Philippines)",Sales & GTM,2026-12-16T05:55:53.132+00:00,2026-12-16T05:55:53.132+00:00,0,2026-12-16,2026-12-16,,0
-openai,ashby,5b37b1ff-405c-4f2c-8c26-abc8aa96cfcf,"Account Director, Large Enterprise (Malaysia)",Sales & GTM,2026-12-16T05:55:00.870+00:00,2026-12-16T05:55:00.870+00:00,0,2026-12-16,2026-12-16,,0
-openai,ashby,74d7ff0f-e1d5-4d05-8d18-150b69893d48,"Account Director, Large Enterprise (Vietnam)",Sales & GTM,2026-12-16T05:54:36.302+00:00,2026-12-16T05:54:36.302+00:00,0,2026-12-16,2026-12-16,,0
-openai,ashby,7693a05a-2229-41fc-a2be-8f8326ba4098,"Account Director, Large Enterprise (Indonesia)",Sales & GTM,2026-12-16T05:55:27.546+00:00,2026-12-16T05:55:27.546+00:00,0,2026-12-16,2026-12-16,,0
+openai,ashby,35e650c8-f5a1-470e-82e0-f5366afddfc8,"Client Partner, Ads Solutions - Telco",Sales & GTM,2026-12-16T15:48:20.683+00:00,2026-12-16T15:48:20.683+00:00,0,2026-12-16,2026-12-16,,0
+openai,ashby,435a8ae6-a435-488f-9a48-c160a00a3b2d,Child Safety Manager,Security & Trust,2026-12-16T08:33:39.809+00:00,2026-12-16T08:33:39.809+00:00,0,2026-12-16,2026-12-16,,0
+openai,ashby,46703db4-6023-4ac6-93a8-22dc95009945,"Software Engineer, Integrity Foundations - London",Engineering,2026-12-16T17:30:49.879+00:00,2026-12-16T17:30:49.879+00:00,0,2026-12-16,2026-12-16,,0
+openai,ashby,4948533f-1df6-49f7-af9e-a2da0e02ebca,"Data Scientist, Capacity Analysis & Tooling",Engineering,2026-12-16T13:05:25.865+00:00,2026-12-16T13:05:25.865+00:00,0,2026-12-16,2026-12-16,,0
+openai,ashby,4a022406-9af0-45de-859d-109635b8f3b9,"Regional Workplace Events Manager, APAC",People,2026-12-16T11:41:30.221+00:00,2026-12-16T11:41:30.221+00:00,0,2026-12-16,2026-12-16,,0
+openai,ashby,4b6bc170-0cb5-4868-8f2f-7ad4e0be9cd2,"Account Director, Large Enterprise (Philippines)",Sales & GTM,2026-12-16T05:55:53.132+00:00,2026-12-16T05:55:53.132+00:00,0,2026-12-16,2026-12-16,2026-12-16,0
+openai,ashby,5b37b1ff-405c-4f2c-8c26-abc8aa96cfcf,"Account Director, Large Enterprise (ASEAN)",Sales & GTM,2026-12-16T14:21:50.040+00:00,2026-12-16T05:55:00.870+00:00,1,2026-12-16,2026-12-16,,0
+openai,ashby,639f5d04-4411-4d7b-8f84-a71c88ba8e3f,Proposal Manager,Sales & GTM,2026-12-16T14:39:42.539+00:00,2026-12-16T14:39:42.539+00:00,0,2026-12-16,2026-12-16,,0
+openai,ashby,68f7a874-d124-4a13-a65d-768053303824,"Client Partner, Ads Solutions - QSR",Sales & GTM,2026-12-16T15:48:12.358+00:00,2026-12-16T15:48:12.358+00:00,0,2026-12-16,2026-12-16,,0
+openai,ashby,74d7ff0f-e1d5-4d05-8d18-150b69893d48,"Account Director, Large Enterprise (Vietnam)",Sales & GTM,2026-12-16T05:54:36.302+00:00,2026-12-16T05:54:36.302+00:00,0,2026-12-16,2026-12-16,2026-12-16,0
+openai,ashby,760746bd-8d4c-4972-9b59-4beefae05c8c,"Head of Design, Enterprise Verticals",Operations & Support,2026-12-16T18:34:51.758+00:00,2026-12-16T18:34:51.758+00:00,0,2026-12-16,2026-12-16,,0
+openai,ashby,7693a05a-2229-41fc-a2be-8f8326ba4098,"Account Director, Large Enterprise (Indonesia)",Sales & GTM,2026-12-16T05:55:27.546+00:00,2026-12-16T05:55:27.546+00:00,0,2026-12-16,2026-12-16,2026-12-16,0
 openai,ashby,795dbbc9-998d-4c9e-885a-5598553a186c,"Data Scientist, Forward Deployed Engineering",Data & Analytics,2026-12-15T23:15:39.588+00:00,2026-12-15T23:15:39.588+00:00,0,2026-12-16,2026-12-16,,0
+openai,ashby,841c2eff-bd6b-482f-bc1a-8a0780b26901,"Partnerships Lead, Healthcare",Sales & GTM,2026-12-16T15:53:36.160+00:00,2026-12-16T15:53:36.160+00:00,0,2026-12-16,2026-12-16,,0
+openai,ashby,97b4f21e-6d86-49ee-bf98-0a40db0258ba,Capture Manager ,Sales & GTM,2026-12-16T14:35:46.534+00:00,2026-12-16T14:35:46.534+00:00,0,2026-12-16,2026-12-16,,0
 openai,ashby,a2321d29-953b-4246-bdf3-f1e4168aa338,"GTM Strategy & Operations, Technical Success (AAA)",Sales & GTM,2026-12-15T16:38:27.342+00:00,2026-12-15T16:38:27.342+00:00,0,2026-12-16,2026-12-16,,0
 openai,ashby,a4453a40-6853-4361-a7c0-99accafae797,"Technical Sales Enablement Lead, Applied AI Architecture EMEA",Sales & GTM,2026-12-15T17:45:48.507+00:00,2026-12-15T17:45:48.507+00:00,0,2026-12-16,2026-12-16,,0
+openai,ashby,a5d7531f-2440-49c4-90dd-6dd4039910de,"Manager, Forward Deployed Engineering - UAE",Engineering,2026-12-16T10:40:54.050+00:00,2026-12-16T10:40:54.050+00:00,0,2026-12-16,2026-12-16,,0
+openai,ashby,da8aa611-c76f-4a75-a02b-012c57be2ec6,"Account Director, Enterprise - Italy",Sales & GTM,2026-12-16T16:24:51.476+00:00,2026-12-16T16:24:51.476+00:00,0,2026-12-16,2026-12-16,,0
 openai,ashby,fdf2201f-e2ad-4b4a-9da4-776f64b4fa62,"Technical Sourcer, Research",Research & ML,2026-12-15T21:09:16.285+00:00,2026-12-15T21:09:16.285+00:00,0,2026-12-16,2026-12-16,,0
