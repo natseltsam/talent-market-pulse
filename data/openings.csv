@@ -158,3 +158,8 @@ snapshot_date,company,source,open_jobs,open_postings,missing_department,unmapped
 2026-12-24,deliveroo,greenhouse,162,182,0,4,0
 2026-12-24,okta,greenhouse,313,318,0,1,0
 2026-12-24,openai,ashby,877,877,0,0,
+2026-12-25,anthropic,greenhouse,679,736,0,0,0
+2026-12-25,binance,greenhouse,230,237,0,6,1
+2026-12-25,deliveroo,greenhouse,162,182,0,4,0
+2026-12-25,okta,greenhouse,310,314,0,1,0
+2026-12-25,openai,ashby,878,878,0,0,
